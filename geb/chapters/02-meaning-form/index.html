@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数学中的意义与形式 · G.E.B.</title>
+  <script type="module" crossorigin src="/geb/assets/app/02-meaning-form.js"></script>
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/copyright.js">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/02-meaning-form.css">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/geb2.css">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/chapter.css">
+</head>
+<body>
+  <nav class="site-navigation" aria-label="网站导航">
+    <a class="geb-home-link" href="/geb/" aria-label="返回 G.E.B. 首页">G.E.B.</a>
+    <a class="site-home-link" href="/">返回网站首页</a>
+  </nav>
+  <main class="chapter-page meaning-page">
+    <header class="chapter-heading">
+      <p class="chapter-number">第二章 · 02</p>
+      <h1>数学中的意义与形式</h1>
+      <p class="chapter-lead">无意义的符号，如何承载数学的真理？</p>
+    </header>
+
+    <div class="chapter-content">
+      <div class="meaning-intro">
+        <p>本章探讨形式与意义的关系：一套看似没有意义的符号，如何通过规则表达数学真理？</p>
+        <p>书中引入了 pq 系统，其中 <code>p</code> 让人联想到 plus（加），<code>q</code> 取自 equals（等于）中的字母 q，<code>-</code> 的数量代表数字。于是，一串符号便能表达一道加法算式。</p>
+
+        <div class="pq-example" id="pq-example">
+          <div class="pq-panel" role="group" aria-labelledby="pq-math-label">
+            <p id="pq-math-label">数学表达式</p>
+            <div class="pq-expression">
+              <select class="pq-first" aria-label="第一个加数" data-pq-addend="0"></select>
+              <span class="pq-plus">+</span>
+              <select class="pq-second" aria-label="第二个加数" data-pq-addend="1"></select>
+              <span class="pq-equals">=</span>
+              <output class="pq-sum" id="pq-sum">5</output>
+            </div>
+          </div>
+          <div class="pq-panel" role="group" aria-labelledby="pq-symbols-label">
+            <p id="pq-symbols-label">pq 系统</p>
+            <div class="pq-expression pq-symbols">
+              <select class="pq-first" aria-label="第一组短横线" data-pq-addend="0" data-pq-symbols></select><span class="pq-plus">p</span><select class="pq-second" aria-label="第二组短横线" data-pq-addend="1" data-pq-symbols></select><span class="pq-equals">q</span><code class="pq-sum" id="pq-symbol-sum">-----</code>
+            </div>
+          </div>
+        </div>
+
+        <p>形式与意义的对应并不只存在于数学符号中，计算机程序也可以转换为汇编指令，再编码为二进制数字，进而成为机器能够执行的指令。</p>
+        <p>接下来，沿着一段程序的转换过程，看看计算机如何按照符号规则完成运算。</p>
+      </div>
+
+      <section class="meaning-section" aria-labelledby="compile-heading">
+        <header class="meaning-section-heading">
+          <h2 id="compile-heading"><span>01</span> 从程序到汇编</h2>
+          <p>编译器将高级语言程序转换为机器可以执行的指令。汇编语言是这些指令的一种可读表示。</p>
+        </header>
+        <div class="meaning-workbench">
+          <div class="meaning-toolbar">
+            <fieldset class="meaning-programs">
+              <legend class="meaning-sr">预设程序</legend>
+              <label><input type="radio" name="preset" value="addition" checked><span>加法运算</span></label>
+              <label><input type="radio" name="preset" value="condition"><span>条件判断</span></label>
+              <label><input type="radio" name="preset" value="loop"><span>循环计算</span></label>
+            </fieldset>
+          </div>
+          <div class="meaning-compile">
+            <div class="meaning-pane">
+              <h3>源程序</h3>
+              <pre class="meaning-code"><code id="source-code">a = 3 + 5;</code></pre>
+            </div>
+            <div class="meaning-pane">
+              <h3>编译结果</h3>
+              <div id="compiled-code" class="meaning-code"></div>
+            </div>
+          </div>
+          <form id="compile-form" class="meaning-toolbar meaning-controls" novalidate>
+            <div id="program-parameters" class="meaning-parameters"></div>
+            <button id="compile-button" class="meaning-primary" type="submit">编译程序</button>
+            <p id="compile-status" class="meaning-status" role="status"></p>
+          </form>
+        </div>
+        <details class="meaning-note">
+          <summary>真实编译器也是这样吗？</summary>
+          <h3>哪些是真的？</h3>
+          <p>汇编语言确实可以表示 CPU 执行的指令。真实编译器也能将高级语言转换为这些指令。</p>
+          <h3>哪些经过了简化？</h3>
+          <p>真实编译器会进行优化。例如 <code>3 + 5</code> 可能在编译阶段直接变成 <code>8</code>。编译器、优化设置和目标平台都会影响结果。这里采用固定的汇编方案，保留运算过程。</p>
+        </details>
+      </section>
+
+      <section class="meaning-section" aria-labelledby="encode-heading">
+        <header class="meaning-section-heading">
+          <h2 id="encode-heading"><span>02</span> 从汇编到机器码</h2>
+          <p>汇编器按照指令集规定的编码格式，将文字指令转换为机器码。机器码是一串二进制数字。</p>
+        </header>
+        <div class="meaning-workbench">
+          <div class="meaning-encode">
+            <div class="meaning-pane">
+              <h3>汇编指令 · 地址为十六进制</h3>
+              <div id="instruction-list"></div>
+            </div>
+            <div class="meaning-pane">
+              <h3>选中指令的机器码</h3>
+              <div id="instruction-inspector"></div>
+            </div>
+          </div>
+          <div class="meaning-pane meaning-byte-stream">
+            <h3>完整机器码</h3>
+            <dl>
+              <div><dt>十六进制</dt><dd><code id="program-hex">—</code></dd></div>
+              <div><dt>二进制</dt><dd><code id="program-binary">—</code></dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="meaning-section-actions">
+          <button type="button" data-open-dialog="more-x86" aria-haspopup="dialog">更多 x86 指令</button>
+          <details class="meaning-note">
+            <summary>真实机器码也是这样吗？</summary>
+            <h3>哪些是真的？</h3>
+            <p>这里使用真实的 x86 指令编码。CPU 根据字节识别操作、寄存器和数据。</p>
+            <h3>哪些经过了简化？</h3>
+            <p>真实 x86 指令的长度和操作数宽度各不相同，多字节数值通常以小端序存放。教学程序使用单字节立即数和跳转位移。</p>
+            <p><a href="https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html" target="_blank" rel="noopener noreferrer">Intel 指令集参考手册</a></p>
+          </details>
+        </div>
+        <dialog class="meaning-dialog" id="more-x86" aria-labelledby="more-x86-title">
+          <div class="meaning-dialog-content">
+            <header>
+              <h3 id="more-x86-title">更多 x86 指令</h3>
+              <form method="dialog"><button>关闭</button></form>
+            </header>
+            <div id="x86-reference"></div>
+            <div class="meaning-glossary">
+              <h4>缩写与编码记号</h4>
+              <p><code>AL</code> 和 <code>AH</code> 分别是 <code>AX</code> 的低、高 8 位，<code>BL</code> 是 <code>BX</code> 的低 8 位。<code>AX</code>、<code>BX</code> 分别是 <code>RAX</code>、<code>RBX</code> 的低 16 位。</p>
+              <p><code>ZF</code> 是零标志，<code>CF</code> 是无符号进位或借位标志。</p>
+              <p><code>ib</code> 是 8 位立即数，<code>cb</code>、<code>cd</code> 是相对下一条指令的 8 位、32 位有符号位移。<code>+rb</code>、<code>+rd</code> 表示操作码包含寄存器编号。<code>/r</code> 表示后接 ModR/M 字节，<code>/0</code> 至 <code>/7</code> 表示该字节中的操作码扩展。</p>
+            </div>
+          </div>
+        </dialog>
+      </section>
+
+      <section class="meaning-section" aria-labelledby="execute-heading">
+        <header class="meaning-section-heading">
+          <h2 id="execute-heading"><span>03</span> 从机器码到计算</h2>
+          <p>CPU 读取机器码，按照指令集规定的规则解码和执行，并改变寄存器及程序状态。</p>
+        </header>
+        <div class="meaning-workbench">
+          <div class="meaning-toolbar meaning-controls">
+            <button id="step-cpu" type="button" class="meaning-primary" disabled>单步执行</button>
+            <button id="run-cpu" type="button" disabled>连续运行</button>
+            <button id="undo-cpu" type="button" disabled>上一步</button>
+            <button id="reset-cpu" type="button" disabled>重置</button>
+            <p id="cpu-status" class="meaning-status" role="status"></p>
+          </div>
+          <div class="meaning-cpu">
+            <div class="meaning-pane">
+              <h3>指令存储区</h3>
+              <p class="meaning-ip">IP <code id="cpu-ip">—</code></p>
+              <div id="cpu-memory" class="meaning-memory"></div>
+              <p id="cpu-end" class="meaning-caption"></p>
+              <div class="meaning-memory-legend" aria-label="指令状态图例">
+                <span class="meaning-next"><b aria-hidden="true">▼</b> 下一条执行</span>
+                <span class="meaning-executed"><b aria-hidden="true">●</b> 最近执行</span>
+              </div>
+            </div>
+            <div class="meaning-pane">
+              <h3>下一条指令</h3>
+              <ol class="meaning-pipeline" id="cpu-pipeline" aria-label="教学 CPU 的执行阶段">
+                <li><h3>解码</h3><div id="cpu-decode"></div></li>
+                <li><h3>执行</h3><div id="cpu-execute"></div></li>
+                <li><h3>写回</h3><div id="cpu-writeback"></div></li>
+              </ol>
+            </div>
+            <div class="meaning-pane meaning-processor">
+              <h3>CPU</h3>
+              <div class="meaning-processor-state">
+                <div>
+                  <h4>寄存器</h4>
+                  <div class="meaning-registers" id="cpu-registers"></div>
+                </div>
+                <div>
+                  <h4>状态标志</h4>
+                  <div id="cpu-flags" class="meaning-flags"></div>
+                  <p class="meaning-caption">ZF 表示结果是否为零。CF 表示无符号进位或借位。</p>
+                </div>
+              </div>
+              <div class="meaning-alu-panel">
+                <h4>算术逻辑单元（ALU）</h4>
+                <p class="meaning-caption">根据指令执行算术或逻辑运算。</p>
+                <div id="cpu-alu"></div>
+              </div>
+            </div>
+          </div>
+          <div id="cpu-overflow" class="meaning-overflow" hidden></div>
+          <details class="meaning-history">
+            <summary>执行历史 <span id="history-count">0 步</span></summary>
+            <div id="cpu-history"></div>
+          </details>
+        </div>
+        <div class="meaning-section-actions">
+          <details class="meaning-note">
+            <summary>真实 CPU 也是这样工作的吗？</summary>
+            <h3>哪些是真的？</h3>
+            <p>CPU 确实按照指令集规定的规则读取、解码并执行机器码。</p>
+            <p>寄存器负责保存数据。算术逻辑单元（ALU）执行加减法、比较及逻辑运算。状态标志记录某些运算结果的性质，并影响条件跳转。</p>
+            <p>二进制加法确实可以由半加器和全加器等逻辑电路实现。加法、减法和比较也可以复用部分运算电路。</p>
+            <h3>哪些经过了简化？</h3>
+            <p>现代 CPU 的内部结构比这里复杂得多。它们可能包含多个整数执行单元、专门的乘除法电路，以及复杂的指令解码、流水线和乱序执行机制。</p>
+            <p>本演示将 CPU 简化为寄存器、状态标志和一个 ALU，以便观察机器码如何影响运算和程序流程。</p>
+            <p>ALU 中展示的是一种教学用的行波进位加法器。真实 CPU 可能采用更快的进位结构。</p>
+            <p>这里展示的「解码、执行、写回」是帮助理解指令行为的逻辑步骤。实际时钟周期取决于处理器的实现。</p>
+          </details>
+        </div>
+      </section>
+
+      <div class="meaning-conclusion">
+        <h2>同一计算，不同形式</h2>
+        <p>源程序表达要计算什么，汇编把它拆成操作，机器码记录执行这些操作所需的字节。CPU 只处理字节，但在确定的编码和执行规则下，这些字节能实现源程序表达的计算。</p>
+      </div>
+    </div>
+
+    <nav class="chapter-navigation" aria-label="章节导航">
+      <a class="chapter-link" href="/geb/chapters/01-mu-puzzle/"><span>上一章</span><span><span aria-hidden="true">←</span> MU 谜题</span></a>
+      <a class="chapter-link" href="/geb/404.html"><span>下一章</span><span>图形与衬底 <span aria-hidden="true">→</span></span></a>
+    </nav>
+  </main>
+  <footer>© 2014–<span id="copyright-year">2026</span> <a href="/">@ztgeng</a>. All rights reserved.</footer>
+</body>
+</html>

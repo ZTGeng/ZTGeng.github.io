@@ -102,7 +102,8 @@ geb/
 │   ├── home/                      # 首页脚本、样式和木雕场景
 │   └── chapters/
 │       ├── 00-intro/              # 序章的人物介绍、分页及互动
-│       └── 01-mu-puzzle/          # 第一章的介绍和 MIU 工作台
+│       ├── 01-mu-puzzle/          # 第一章的介绍和 MIU 工作台
+│       └── 02-meaning-form/       # 第二章的编译、编码和 x86 执行工作台
 ├── shared/                        # 通用主题、章节版式和跨页面脚本
 ├── assets/model/                  # 模型与诊断文件
 ├── assets/app/                    # 生成的浏览器资源
