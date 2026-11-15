@@ -20,7 +20,7 @@ for (i = 0; i < ${e}; i++) {
       </dl>`:w=`
       <p>地址 <code>${p(d)}</code>，长度 ${l-d} 字节，下一地址 <code>${p(l)}</code>。</p>
       <p>目标地址 − 下一地址<br><code>${p(a)}h − ${p(l)}h = ${u}</code></p>
-      <p>8 位补码 <code>${p(f.at(-1))}</code></p>`,e.insertAdjacentHTML("beforeend",`<div class="meaning-field-rules">
+      <p>8 位补码 <code>${p(f.at(-1))}</code></p>`,e.insertAdjacentHTML("beforeend",`<div class="meaning-field-rules chapter-explanation">
     <h4>字段说明</h4>
     <dl>${x.map(({kind:h,value:g,label:C})=>`<div data-rule-field="${h}">
       <dt><code>${p(g)}</code> · ${C}</dt><dd>${G(t,h)}</dd>

@@ -3,11 +3,11 @@
 [data-person="escher"] { --chapter-accent: #98bbb0; }
 [data-person="bach"] { --chapter-accent: #b8a4cf; }
 
-.person-introduction { max-width: 760px; min-height: 180px; }
+.person-introduction { max-width: var(--chapter-prose-width); min-height: 180px; }
 .person-meta { margin: 0 0 12px; color: var(--person-color); font-size: 12px; line-height: 1.8; }
 .person-introduction h2 { margin: 0; font-size: 23px; font-weight: 500; line-height: 1.6; }
 .person-introduction h2 span { display: block; color: var(--muted); font: 16px/1.8 Georgia, serif; }
-.person-introduction > p:last-child { margin: 16px 0 0; color: var(--muted); font-size: 15px; line-height: 1.95; }
+.person-introduction > p:last-child { margin: 16px 0 0; }
 
 @media (max-width: 540px) {
   .person-introduction h2 { font-size: 21px; }

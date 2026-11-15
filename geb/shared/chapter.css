@@ -1,5 +1,8 @@
 .chapter-page {
   --chapter-accent: #98bbb0;
+  --chapter-mono: Consolas, "Cascadia Mono", ui-monospace, monospace;
+  --chapter-prose-width: 760px;
+  --chapter-paragraph-gap: 12px;
   width: min(960px, 100%);
   margin-inline: auto;
   padding: 24px 32px 0;
@@ -21,7 +24,20 @@
   letter-spacing: 0.04em;
 }
 
-.chapter-lead { margin: 14px 0 0; color: var(--muted); line-height: 1.8; }
+.chapter-lead { margin: 14px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.8; }
+
+.chapter-prose {
+  max-inline-size: var(--chapter-prose-width);
+  color: var(--ink);
+  font-size: 0.9375rem;
+  line-height: 1.9;
+}
+
+.chapter-explanation { font-size: 0.8125rem; line-height: 1.75; }
+.chapter-prose > p { margin: 0; }
+.chapter-prose > p + p, .chapter-explanation p + p { margin-block-start: var(--chapter-paragraph-gap); }
+
+.chapter-page :is(code, pre) { font-family: var(--chapter-mono); font-variant-ligatures: none; }
 
 .chapter-tabs {
   display: grid;
@@ -58,12 +74,12 @@
 .chapter-panel[hidden] { display: none; }
 
 .lesson-stage { padding: 32px 0 48px; }
-.lesson-heading { max-width: 760px; margin-bottom: 28px; }
+.lesson-heading { max-width: var(--chapter-prose-width); margin-bottom: 28px; }
 .lesson-stage .lesson-eyebrow { margin: 0 0 10px; color: var(--chapter-accent); font-size: 12px; line-height: 1.9; letter-spacing: 0.1em; }
 .lesson-heading .lesson-title { margin: 0; font-size: clamp(24px, 4vw, 30px); font-weight: 500; line-height: 1.6; }
-.lesson-heading .lesson-description { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.9; }
+.lesson-heading .lesson-description { margin: 14px 0 0; }
 
-.lesson-details { margin-top: 24px; font-size: 13px; line-height: 1.9; }
+.lesson-details { margin-top: 24px; }
 .lesson-details summary { width: fit-content; cursor: pointer; color: var(--chapter-accent); text-underline-offset: 4px; }
 .lesson-details summary:hover { text-decoration: underline; }
 .lesson-details summary:focus-visible,

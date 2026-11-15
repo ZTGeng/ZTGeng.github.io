@@ -6,19 +6,15 @@
   --gold: #e5bd85;
   --violet: #d1bce8;
   --active: #a9d1bf;
-  --mono: Consolas, "Cascadia Mono", ui-monospace, monospace;
   width: min(1080px, 100%);
   font-size: 14px;
   line-height: 1.65;
 }
 
 .meaning-page .chapter-heading { margin-bottom: 18px; }
-.meaning-page code, .meaning-page pre { font-family: var(--mono); font-variant-ligatures: none; }
-.meaning-page :is(p, h2, h3, pre, dl, dd, ol) { margin: 0; }
+:where(.meaning-page) :is(p, h2, h3, pre, dl, dd, ol) { margin: 0; }
 .meaning-page .chapter-number { margin-bottom: 12px; }
-.meaning-page .chapter-lead { margin-top: 12px; color: var(--active); }
 .meaning-page .chapter-content { display: grid; gap: 32px; margin-bottom: 24px; overflow-anchor: none; }
-.meaning-intro { max-width: 780px; color: var(--muted); display: grid; gap: 4px; line-height: 1.9; }
 .pq-example {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.85fr);
@@ -36,7 +32,7 @@
   align-items: center;
   gap: 8px;
   color: var(--ink);
-  font: 16px/1.5 var(--mono);
+  font: 16px/1.5 var(--chapter-mono);
 }
 .pq-expression select {
   padding: 1px 3px;
@@ -76,11 +72,11 @@
 }
 .meaning-section-heading h2 span {
   color: var(--active);
-  font: 14px var(--mono);
+  font: 14px var(--chapter-mono);
   margin-right: 10px;
   vertical-align: 0.12em;
 }
-.meaning-section-heading > p { margin-top: 4px; color: var(--muted); }
+.meaning-section-heading > p { margin-top: 4px; }
 .meaning-note { margin: 8px 0 0 auto; max-width: 740px; }
 .meaning-page :is(.meaning-note, .meaning-history) > summary {
   width: fit-content;
@@ -94,8 +90,7 @@
   background: var(--well);
 }
 .meaning-note h3 { margin: 8px 0 2px; font-size: 13px; }
-.meaning-note :is(p, a) { color: var(--muted); font-size: 13px; }
-.meaning-note p + p { margin-top: 4px; }
+.meaning-note p { color: var(--muted); }
 .meaning-note a { margin-inline-start: 0.3em; color: var(--active); }
 .meaning-workbench {
   border: 1px solid var(--line);
@@ -155,7 +150,7 @@
 .meaning-parameters, .meaning-parameters label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .meaning-parameters { gap: 8px 16px; margin-inline-end: 8px; }
 .meaning-parameters label { color: var(--muted); font-size: 13px; }
-.meaning-parameters input { width: 65px; min-height: 32px; padding: 3px 6px; font: 14px var(--mono); }
+.meaning-parameters input { width: 65px; min-height: 32px; padding: 3px 6px; font: 14px var(--chapter-mono); }
 .meaning-parameters input[aria-invalid="true"] { border-color: #f4a994; }
 .meaning-status { color: var(--active); font-size: 12px; margin-inline-start: auto !important; }
 .meaning-page .meaning-error { color: #f4a994; }
@@ -199,7 +194,7 @@
   min-height: 30px;
   background: var(--well);
   border: 1px solid transparent;
-  font: 13px/1.4 var(--mono);
+  font: 13px/1.4 var(--chapter-mono);
 }
 .meaning-instruction code:last-child, .meaning-asm-label code:last-child { overflow-wrap: anywhere; }
 .meaning-asm-label { background: transparent; color: var(--muted); }
@@ -209,7 +204,7 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
   gap: 12px;
 }
-.meaning-field-rules { border-inline-start: 1px solid var(--line); padding-inline-start: 12px; font-size: 12px; }
+.meaning-field-rules { border-inline-start: 1px solid var(--line); padding-inline-start: 12px; }
 .meaning-field-rules > dl > div { display: flex; flex-wrap: wrap; gap: 0 8px; margin-bottom: 3px; }
 .meaning-field-rules dt { font-weight: 600; }
 .meaning-field-rules dd { color: var(--muted); }
@@ -255,13 +250,13 @@
 .meaning-reference-table :is(th, td) { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: start; vertical-align: top; }
 .meaning-reference-table th { color: var(--muted); background: var(--well); }
 .meaning-reference-table td { overflow-wrap: anywhere; }
-.meaning-glossary { margin-top: 14px; color: var(--muted); font-size: 12px; }
+.meaning-glossary { margin-top: 14px; color: var(--muted); }
 .meaning-asm { margin-bottom: 7px; }
 .meaning-byte-row { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 6px; }
 .meaning-page .meaning-field {
   min-height: 26px;
   padding: 2px 5px;
-  font: 13px/1.3 var(--mono);
+  font: 13px/1.3 var(--chapter-mono);
   background: var(--well);
 }
 .meaning-field[data-field="opcode"] { color: var(--active); }
@@ -290,7 +285,7 @@
 .meaning-memory-markers, .meaning-memory-legend { display: flex; flex-wrap: wrap; gap: 0 4px; font-size: 10px; }
 .meaning-memory-markers { height: 14px; justify-content: center; line-height: 14px; }
 .meaning-memory-legend { font-size: 12px; gap: 0 14px; margin-block: 6px 12px; }
-.meaning-memory small { font: 10px var(--mono); color: var(--muted); }
+.meaning-memory small { font: 10px var(--chapter-mono); color: var(--muted); }
 .meaning-memory code { font-size: 13px; }
 .meaning-processor > h3 { color: var(--active); }
 .meaning-processor-state { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr)); gap: 10px; }
@@ -305,12 +300,12 @@
   border: 1px solid var(--line);
   background: var(--well);
 }
-.meaning-register strong { color: var(--violet); font: 600 13px var(--mono); }
+.meaning-register strong { color: var(--violet); font: 600 13px var(--chapter-mono); }
 .meaning-register code { justify-self: center; }
 .meaning-register span { color: var(--muted); }
 .meaning-register[data-written] { border-color: var(--violet); }
 .meaning-flags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
-.meaning-flags > span { padding: 2px 7px; border: 1px solid var(--line); border-radius: 4px; font: 13px/1.55 var(--mono); }
+.meaning-flags > span { padding: 2px 7px; border: 1px solid var(--line); border-radius: 4px; font: 13px/1.55 var(--chapter-mono); }
 .meaning-flags .meaning-read-flag { color: var(--gold); border-color: var(--gold); }
 .meaning-pipeline { list-style: none; padding: 0; }
 .meaning-pipeline li { position: relative; padding: 6px 9px; border: 1px solid var(--line); border-radius: 5px; background: var(--well); font-size: 12px; }
@@ -340,7 +335,7 @@
 #cpu-history button[aria-pressed="true"] { border-color: var(--active); }
 #cpu-history button span { color: var(--muted); }
 .meaning-conclusion { border-top: 1px solid var(--line); padding-top: 16px; }
-.meaning-conclusion p { margin-top: 3px; color: var(--muted); max-width: 720px; }
+.meaning-conclusion p { margin-top: 3px; }
 
 @media (max-width: 760px) {
   .meaning-encode, .meaning-cpu { grid-template-columns: minmax(0, 1fr); }

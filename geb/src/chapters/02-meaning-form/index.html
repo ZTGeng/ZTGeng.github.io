@@ -19,7 +19,7 @@
     </header>
 
     <div class="chapter-content">
-      <div class="meaning-intro">
+      <div class="meaning-intro chapter-prose">
         <p>本章探讨形式与意义的关系：一套看似没有意义的符号，如何通过规则表达数学真理？</p>
         <p>书中引入了 pq 系统，其中 <code>p</code> 让人联想到 plus（加），<code>q</code> 取自 equals（等于）中的字母 q，<code>-</code> 的数量代表数字。于是，一串符号便能表达一道加法算式。</p>
 
@@ -49,7 +49,7 @@
       <section class="meaning-section" aria-labelledby="compile-heading">
         <header class="meaning-section-heading">
           <h2 id="compile-heading"><span>01</span> 从程序到汇编</h2>
-          <p>编译器将高级语言程序转换为机器可以执行的指令。汇编语言是这些指令的一种可读表示。</p>
+          <p class="chapter-prose">编译器将高级语言程序转换为机器可以执行的指令。汇编语言是这些指令的一种可读表示。</p>
         </header>
         <div class="meaning-workbench">
           <div class="meaning-toolbar">
@@ -76,7 +76,7 @@
             <p id="compile-status" class="meaning-status" role="status"></p>
           </form>
         </div>
-        <details class="meaning-note">
+        <details class="meaning-note chapter-explanation">
           <summary>真实编译器也是这样吗？</summary>
           <h3>哪些是真的？</h3>
           <p>汇编语言确实可以表示 CPU 执行的指令。真实编译器也能将高级语言转换为这些指令。</p>
@@ -88,7 +88,7 @@
       <section class="meaning-section" aria-labelledby="encode-heading">
         <header class="meaning-section-heading">
           <h2 id="encode-heading"><span>02</span> 从汇编到机器码</h2>
-          <p>汇编器按照指令集规定的编码格式，将文字指令转换为机器码。机器码是一串二进制数字。</p>
+          <p class="chapter-prose">汇编器按照指令集规定的编码格式，将文字指令转换为机器码。机器码是一串二进制数字。</p>
         </header>
         <div class="meaning-workbench">
           <div class="meaning-encode">
@@ -111,7 +111,7 @@
         </div>
         <div class="meaning-section-actions">
           <button type="button" data-open-dialog="more-x86" aria-haspopup="dialog">更多 x86 指令</button>
-          <details class="meaning-note">
+          <details class="meaning-note chapter-explanation">
             <summary>真实机器码也是这样吗？</summary>
             <h3>哪些是真的？</h3>
             <p>这里使用真实的 x86 指令编码。CPU 根据字节识别操作、寄存器和数据。</p>
@@ -127,7 +127,7 @@
               <form method="dialog"><button>关闭</button></form>
             </header>
             <div id="x86-reference"></div>
-            <div class="meaning-glossary">
+            <div class="meaning-glossary chapter-explanation">
               <h4>缩写与编码记号</h4>
               <p><code>AL</code> 和 <code>AH</code> 分别是 <code>AX</code> 的低、高 8 位，<code>BL</code> 是 <code>BX</code> 的低 8 位。<code>AX</code>、<code>BX</code> 分别是 <code>RAX</code>、<code>RBX</code> 的低 16 位。</p>
               <p><code>ZF</code> 是零标志，<code>CF</code> 是无符号进位或借位标志。</p>
@@ -140,7 +140,7 @@
       <section class="meaning-section" aria-labelledby="execute-heading">
         <header class="meaning-section-heading">
           <h2 id="execute-heading"><span>03</span> 从机器码到计算</h2>
-          <p>CPU 读取机器码，按照指令集规定的规则解码和执行，并改变寄存器及程序状态。</p>
+          <p class="chapter-prose">CPU 读取机器码，按照指令集规定的规则解码和执行，并改变寄存器及程序状态。</p>
         </header>
         <div class="meaning-workbench">
           <div class="meaning-toolbar meaning-controls">
@@ -164,9 +164,9 @@
             <div class="meaning-pane">
               <h3>下一条指令</h3>
               <ol class="meaning-pipeline" id="cpu-pipeline" aria-label="教学 CPU 的执行阶段">
-                <li><h3>解码</h3><div id="cpu-decode"></div></li>
-                <li><h3>执行</h3><div id="cpu-execute"></div></li>
-                <li><h3>写回</h3><div id="cpu-writeback"></div></li>
+                <li><h3>解码</h3><div id="cpu-decode" class="chapter-explanation"></div></li>
+                <li><h3>执行</h3><div id="cpu-execute" class="chapter-explanation"></div></li>
+                <li><h3>写回</h3><div id="cpu-writeback" class="chapter-explanation"></div></li>
               </ol>
             </div>
             <div class="meaning-pane meaning-processor">
@@ -196,7 +196,7 @@
           </details>
         </div>
         <div class="meaning-section-actions">
-          <details class="meaning-note">
+          <details class="meaning-note chapter-explanation">
             <summary>真实 CPU 也是这样工作的吗？</summary>
             <h3>哪些是真的？</h3>
             <p>CPU 确实按照指令集规定的规则读取、解码并执行机器码。</p>
@@ -213,7 +213,7 @@
 
       <div class="meaning-conclusion">
         <h2>同一计算，不同形式</h2>
-        <p>源程序表达要计算什么，汇编把它拆成操作，机器码记录执行这些操作所需的字节。CPU 只处理字节，但在确定的编码和执行规则下，这些字节能实现源程序表达的计算。</p>
+        <p class="chapter-prose">源程序表达要计算什么，汇编把它拆成操作，机器码记录执行这些操作所需的字节。CPU 只处理字节，但在确定的编码和执行规则下，这些字节能实现源程序表达的计算。</p>
       </div>
     </div>
 

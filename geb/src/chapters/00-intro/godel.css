@@ -3,7 +3,7 @@
   font-size: 15px;
 }
 
-.godel-lesson p { margin: 12px 0 0; color: var(--muted); }
+.godel-lesson p { margin: 12px 0 0; }
 .godel-lesson h4, .godel-lesson h5 { margin: 0; font-weight: 500; line-height: 1.6; }
 .godel-lesson h4 { font-size: 20px; }
 .godel-lesson h5 { font-size: 16px; }
@@ -13,14 +13,15 @@
 .system-wishes > div { border-left: 2px solid #575042; padding-left: 18px; }
 .system-wishes h5 span { display: block; margin-top: 3px; color: var(--person-color); font-size: 13px; }
 .system-wishes p { margin-top: 8px; }
-.godel-lesson .setup-note, .godel-lesson .statement-note { font-size: 13px; }
+.godel-lesson .chapter-explanation p,
+.godel-lesson p.chapter-explanation { color: var(--muted); }
 
 .godel-lab { padding: 32px; border: 1px solid #514939; border-radius: 8px; background: #1d1e21; }
 .godel-statement { display: flex; align-items: center; gap: 24px; }
 .statement-symbol { color: var(--person-color); font: italic 76px/1 Georgia, serif; }
 .godel-statement blockquote { margin: 0; font-size: clamp(19px, 3vw, 25px); line-height: 1.7; }
 .godel-lab > h4 { margin-top: 30px; }
-.godel-lesson .choice-hint { margin-top: 6px; font-size: 13px; }
+.godel-lesson .choice-hint { margin-top: 6px; }
 .proof-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px 0; }
 .proof-choice { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 15px 10px; border: 1px solid #686050; border-radius: 4px; color: var(--ink); background: transparent; font: inherit; cursor: pointer; }
 .proof-choice span { color: var(--person-color); }
@@ -28,7 +29,7 @@
 .proof-choice[aria-pressed="true"] { background: #383126; border-color: var(--person-color); color: #f2d5a0; }
 .proof-choice:focus-visible { outline: 2px solid var(--person-color); outline-offset: 4px; }
 .proof-result-area { min-height: 370px; border-top: 1px solid #3d3c39; padding-top: 24px; }
-.godel-lesson .proof-prompt { text-align: center; padding-block: 110px; }
+.godel-lesson .proof-prompt { color: var(--muted); text-align: center; padding-block: 110px; }
 .proof-result[hidden], .proof-prompt[hidden] { display: none; }
 .proof-result h5 { color: var(--person-color); font-size: 18px; }
 .proof-steps { margin: 20px 0; padding-left: 26px; }

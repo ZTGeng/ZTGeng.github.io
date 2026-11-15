@@ -81,7 +81,7 @@ export function renderInspector(container, line, instruction) {
       <p>目标地址 − 下一地址<br><code>${hex(target)}h − ${hex(next)}h = ${displacement}</code></p>
       <p>8 位补码 <code>${hex(bytes.at(-1))}</code></p>`;
   }
-  container.insertAdjacentHTML('beforeend', `<div class="meaning-field-rules">
+  container.insertAdjacentHTML('beforeend', `<div class="meaning-field-rules chapter-explanation">
     <h4>字段说明</h4>
     <dl>${fields.map(({ kind, value, label }) => `<div data-rule-field="${kind}">
       <dt><code>${hex(value)}</code> · ${label}</dt><dd>${fieldDescription(instruction, kind)}</dd>
