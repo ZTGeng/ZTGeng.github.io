@@ -104,7 +104,8 @@ geb/
 │       ├── 00-intro/              # 序章的人物介绍、分页及互动
 │       ├── 01-mu-puzzle/          # 第一章的介绍和 MIU 工作台
 │       ├── 02-meaning-form/       # 第二章的编译、编码和 x86 执行工作台
-│       └── 03-figure-ground/      # 第三章的黑白鸟与 BWV 772 双声部工作台
+│       ├── 03-figure-ground/      # 第三章的黑白鸟与 BWV 772 双声部工作台
+│       └── 04-chapter/            # 第四章空白框架，具体章名待定
 ├── shared/                        # 通用主题、章节版式和跨页面脚本
 ├── assets/model/                  # 模型与诊断文件
 ├── assets/app/                    # 生成的浏览器资源
