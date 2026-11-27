@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>图形与衬底 · G.E.B.</title>
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <nav class="site-navigation" aria-label="网站导航">
+    <a class="geb-home-link" href="/geb/" aria-label="返回 G.E.B. 首页">G.E.B.</a>
+    <a class="site-home-link" href="/">返回网站首页</a>
+  </nav>
+  <main class="chapter-page figure-ground-page">
+    <header class="chapter-heading">
+      <p class="chapter-number">第三章 · 03</p>
+      <h1>图形与衬底</h1>
+      <p class="chapter-lead">有些形式系统能机械地生成它们的定理，却不能用另一套同样有效的规则生成所有非定理。</p>
+    </header>
+
+    <div class="chapter-content">
+      <div class="concept-description">
+        <div class="chapter-prose">
+          <p>本章借助图形与音乐，说明形式系统中的一个重要不对称性：一套规则可以不断产生它的定理，但与之相对的非定理，并不一定也能由另一套同样有效的规则逐个产生出来。</p>
+          <p>形式系统所产生的定理，可以看作它的正空间；其余未被证明的对象，可以看作它的负空间。能够由程序不断产生出来的集合，称为递归可枚举；如果还能对任意对象在有限步骤内判定“属于”还是“不属于”，则称为可判定。</p>
+          <p>存在这样一种形式系统：它的定理集可以被机械地生成，而它的非定理集却不是任何一个有效形式系统的定理集。这正是本章最重要的结论。</p>
+        </div>
+        <dl class="concept-cards">
+          <div><dt>正空间</dt><dd>系统能够产生出来的对象</dd></div>
+          <div><dt>负空间</dt><dd>其余对象</dd></div>
+          <div><dt>递归可枚举</dt><dd>程序能不断产生属于集合的对象</dd></div>
+          <div><dt>可判定</dt><dd>程序能对每个对象在有限步骤内回答“属于”或“不属于”</dd></div>
+        </dl>
+      </div>
+
+      <section class="figure-section" aria-labelledby="birds-title">
+        <header class="lesson-heading">
+          <h2 id="birds-title" class="lesson-title">鸟</h2>
+          <p class="lesson-description chapter-prose">以下图案借用了埃舍尔鸟形镶嵌图的思路，用来形象说明正空间、负空间及其不对称性。</p>
+        </header>
+        <figure class="bird-figure">
+          <div class="bird-stage" data-bird-stage data-mode="initial">
+            <div class="bird-art" data-bird-art></div>
+            <button type="button" class="bird-reset" data-bird-reset aria-label="重置鸟图和分页">重置</button>
+          </div>
+          <figcaption>据 M. C. Escher《Twelve Birds》局部描摹，改为黑白配色。<a href="https://uploads3.wikiart.org/images/m-c-escher/twelve-birds.jpg" target="_blank" rel="noopener noreferrer">原作</a></figcaption>
+        </figure>
+        <div class="chapter-tabs bird-tabs" role="tablist" aria-label="鸟图演示" data-collapsible>
+          <button type="button" id="draw-black-tab" class="chapter-tab" role="tab" aria-selected="false" aria-expanded="false" aria-controls="draw-black-panel" tabindex="0">描画黑鸟</button>
+          <button type="button" id="reveal-white-tab" class="chapter-tab" role="tab" aria-selected="false" aria-expanded="false" aria-controls="reveal-white-panel" tabindex="-1">显露白鸟</button>
+          <button type="button" id="generate-white-tab" class="chapter-tab" role="tab" aria-selected="false" aria-expanded="false" aria-controls="generate-white-panel" tabindex="-1">生成白鸟</button>
+        </div>
+        <div id="draw-black-panel" class="chapter-panel bird-panel" role="tabpanel" aria-labelledby="draw-black-tab" tabindex="0" hidden>
+          <h3>描画黑鸟</h3>
+          <div class="chapter-prose">
+            <p>黑鸟表示形式系统能够按规则产生出来的对象。它们被一只只描出，表示一个集合可以由程序不断生成。这种能够不断产生集合成员的性质，称为<strong>递归可枚举</strong>。</p>
+            <p>递归可枚举保证集合中的每个成员最终都能被找到，但仅凭一个对象尚未出现，无法断定它不属于集合。因此，<strong>能够枚举并不保证能够判定</strong>。</p>
+          </div>
+        </div>
+        <div id="reveal-white-panel" class="chapter-panel bird-panel" role="tabpanel" aria-labelledby="reveal-white-tab" tabindex="0" hidden>
+          <h3>显露白鸟</h3>
+          <div class="chapter-prose">
+            <p>随着黑鸟被描出，白鸟也作为背景逐渐显现。黑鸟构成正空间，白鸟则代表所有不属于正空间的对象，即<strong>负空间</strong>。二者互为补集。</p>
+            <p>与黑鸟不同，这里的白鸟只是通过视觉效果显露出来，而不是由另一套规则逐个生成。</p>
+          </div>
+        </div>
+        <div id="generate-white-panel" class="chapter-panel bird-panel" role="tabpanel" aria-labelledby="generate-white-tab" tabindex="0" hidden>
+          <h3>生成白鸟</h3>
+          <div class="chapter-prose">
+            <p>白鸟作为黑鸟的补集始终存在，却不一定能像黑鸟那样，由另一套有效规则逐个生成。正空间与负空间的可生成性未必对称。</p>
+            <p><strong>可以证明：</strong>存在一个形式系统，它的定理集可以被机械地生成，而它的非定理集却不是任何一个有效形式系统的定理集。</p>
+            <p>但这并非所有形式系统的共同性质。有些系统的正空间与负空间都可以分别生成。事实上，<strong>一个集合可判定，当且仅当它与其补集都可递归枚举</strong>。</p>
+          </div>
+          <p class="bird-scope chapter-explanation"><em>有限图案中的黑白鸟都能被逐只描出；上述不可枚举性涉及无限集合。</em></p>
+        </div>
+      </section>
+
+      <section class="figure-section" aria-labelledby="music-title">
+        <header class="lesson-heading">
+          <h2 id="music-title" class="lesson-title">正拍与反拍</h2>
+          <p class="lesson-description chapter-prose">音乐中的正拍与反拍，也可以形成前景与背景的关系。两条旋律在拍点之间交错进行；单独听时各自清楚，同时播放时则彼此衬托。</p>
+        </header>
+        <div class="canon invention" data-invention>
+          <div class="canon-toolbar">
+            <div class="canon-selection"><strong>巴赫 · 二部创意曲第一首 C 大调</strong><span>J. S. Bach · BWV 772 · 22 小节 · 4/4</span></div>
+            <div class="canon-transport" role="group" aria-label="播放控制">
+              <button type="button" class="canon-play" data-music-play><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path data-music-play-icon d="M4 2.5v11L13 8z" fill="currentColor"/></svg><span data-music-play-text>播放</span></button>
+              <button type="button" data-music-rewind aria-label="回到开头">从头</button>
+              <button type="button" data-music-loop aria-pressed="false">循环</button>
+            </div>
+          </div>
+          <div class="canon-zoom" role="group" aria-label="时间轴缩放">
+            <span>时间轴</span>
+            <button type="button" data-music-zoom-out aria-label="缩小时间轴" title="显示更多小节">−</button>
+            <button type="button" data-music-zoom-in aria-label="放大时间轴" title="显示更少小节">＋</button>
+          </div>
+          <div class="canon-timeline-scroll" data-music-scroll tabindex="0" role="region" aria-label="双声部音符时间轴，可横向滚动">
+            <div class="canon-timeline" data-music-timeline>
+              <div class="canon-ruler"><div class="canon-ruler-label">小节<span>4/4</span></div><div class="canon-bars" data-music-bars></div></div>
+              <div data-music-tracks></div>
+              <div class="canon-playhead" data-music-playhead aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="canon-footer">
+            <div class="canon-speed">
+              <label for="invention-rate">整体速度 <output for="invention-rate" data-music-rate-value>1.00×</output></label>
+              <input id="invention-rate" type="range" min="0.5" max="1.5" step="0.5" value="1" list="invention-rate-stops" data-music-rate aria-label="所有声部的整体速度" aria-valuetext="1.00倍">
+              <datalist id="invention-rate-stops"><option value="0.5"></option><option value="1"></option><option value="1.5"></option></datalist>
+              <div class="canon-speed-ticks" aria-hidden="true"><span>0.50×</span><span>1.00×</span><span>1.50×</span></div>
+            </div>
+            <span class="canon-position" data-music-position>第 1 小节 · 第 1 拍</span>
+          </div>
+          <p class="canon-status" data-music-status role="status" aria-live="polite">两个声部同时播放。</p>
+        </div>
+        <p class="music-score-note chapter-explanation">本曲的两个声部都包含正拍与反拍，主题在声部之间交错出现。曲谱由 jeff covey 据 Bach-Gesellschaft 版录入，保留原曲两声部的音高与时值，以合成音播放。<a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=40" target="_blank" rel="noopener noreferrer">Mutopia 曲谱</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p>
+        <p class="music-conclusion chapter-prose">正拍与反拍可以分别被听见，也可以同时成立。它们并不是彼此排斥的两部分，而是在同一结构中相互衬托。音乐中的这种关系，与黑鸟和白鸟在同一幅图中的关系相互呼应。</p>
+      </section>
+    </div>
+
+    <nav class="chapter-navigation" aria-label="章节导航">
+      <a class="chapter-link" href="/geb/chapters/02-meaning-form/"><span>上一章</span><span><span aria-hidden="true">←</span> 数学中的意义与形式</span></a>
+      <a class="chapter-link" href="/geb/404.html"><span>下一章</span><span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer>© 2014–<span id="copyright-year">2026</span> <a href="/">@ztgeng</a>. All rights reserved.</footer>
+</body>
+</html>

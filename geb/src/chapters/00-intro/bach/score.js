@@ -50,12 +50,16 @@ export function noteEvents(piece, tracks, from, to, loop = false) {
   const result = [];
   const firstCycle = loop ? Math.floor(from / length) : 0;
   const lastCycle = loop ? Math.floor(to / length) : 0;
-  const segments = piece.kind === 'audio' ? [{ startBeat: 0, durationBeats: piece.durationBeats }] : piece.notes;
   for (let cycle = firstCycle; cycle <= lastCycle; cycle++) {
-    for (const track of tracks) for (const [index, note] of segments.entries()) {
-      const start = cycle * length + track.start * piece.beats + note.startBeat;
-      const end = start + note.durationBeats;
-      if (start < to && end > from) result.push({ trackId: track.id, index, midi: note.midi, sourceStart: start, start: Math.max(start, from), end: Math.min(end, (cycle + 1) * length) });
+    for (const track of tracks) {
+      const segments = piece.kind === 'audio'
+        ? [{ startBeat: 0, durationBeats: piece.durationBeats }]
+        : track.notes ?? piece.notes;
+      for (const [index, note] of segments.entries()) {
+        const start = cycle * length + track.start * piece.beats + note.startBeat;
+        const end = start + note.durationBeats;
+        if (start < to && end > from) result.push({ trackId: track.id, index, midi: note.midi, sourceStart: start, start: Math.max(start, from), end: Math.min(end, (cycle + 1) * length) });
+      }
     }
   }
   return result;

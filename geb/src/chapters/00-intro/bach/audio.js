@@ -1,6 +1,7 @@
 import { audible, midiFrequency, secondsPerBeat, noteEvents } from './score.js';
 
 export class CanonAudio {
+  /** @param {{ contextFactory?: () => AudioContext, onEnded?: () => void, onError?: (error: Error) => void }} [options] */
   constructor({ contextFactory = () => new AudioContext(), onEnded = () => {}, onError = () => {} } = {}) {
     this.contextFactory = contextFactory;
     this.onEnded = onEnded;
