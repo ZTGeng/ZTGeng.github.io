@@ -6,6 +6,8 @@
   <title>MU 谜题 · G.E.B.</title>
   <script type="module" crossorigin src="/geb/assets/app/01-mu-puzzle.js"></script>
   <link rel="modulepreload" crossorigin href="/geb/assets/app/copyright.js">
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/symbol-workbench.js">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/symbol-workbench.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/01-mu-puzzle.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/geb2.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/chapter.css">
@@ -70,8 +72,8 @@
 
           <aside class="miu-history" aria-labelledby="miu-history-label">
             <div class="miu-row">
-              <h3 id="miu-history-label">可回溯字符串</h3>
-              <button type="button" id="miu-reset" class="miu-quiet" disabled>重置</button>
+              <h3 id="miu-history-label">推导历史</h3>
+              <button type="button" id="miu-reset" class="miu-quiet" disabled>清空</button>
             </div>
             <ol id="miu-history" class="miu-history-list"><li><button type="button" data-node="0" aria-current="step"><code>MI</code><span>起点</span></button></li></ol>
           </aside>

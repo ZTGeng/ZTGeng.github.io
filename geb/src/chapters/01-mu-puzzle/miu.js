@@ -1,4 +1,5 @@
-import './miu.css';
+import '../../../shared/symbol-workbench.css';
+import { createHistoryView } from '../../../shared/symbol-workbench.js';
 import { INITIAL_STRING, MAX_LENGTH, applyRule, matchPositions, resultLength } from './miu-rules.js';
 
 const root = document.getElementById('mu-puzzle');
@@ -38,51 +39,16 @@ function highlightMatch(start = -1) {
   });
 }
 
-function hideHistoryTooltip() {
-  historyTooltip.hidden = true;
-}
-
-function showHistoryTooltip(button) {
-  const code = button.firstElementChild;
-  if (code.scrollWidth <= code.clientWidth) {
-    hideHistoryTooltip();
-    return;
-  }
-
-  historyTooltip.textContent = code.textContent;
-  historyTooltip.hidden = false;
-  const { width, height } = historyTooltip.getBoundingClientRect();
-  const anchor = button.getBoundingClientRect();
-  const gap = 8;
-  const viewportWidth = document.documentElement.clientWidth;
-  const left = Math.max(gap, Math.min(anchor.left, viewportWidth - width - gap));
-  const above = anchor.top - height - gap;
-  const top = above >= gap ? above : Math.min(anchor.bottom + gap, window.innerHeight - height - gap);
-  historyTooltip.style.left = `${left}px`;
-  historyTooltip.style.top = `${Math.max(gap, top)}px`;
-}
-
-function renderHistory() {
-  reset.disabled = current === 0;
-  const rendered = history.children.length;
-  if (rendered < nodes.length) {
-    const rows = nodes.slice(rendered).map(({ value }, offset) => {
-      const id = rendered + offset;
-      const badge = id === 0 ? '<span>起点</span>' : '';
-      return `<li><button type="button" data-node="${id}"><code>${value}</code>${badge}</button></li>`;
-    });
-    history.insertAdjacentHTML('beforeend', rows.join(''));
-  }
-
-  history.querySelector('[aria-current="step"]')?.removeAttribute('aria-current');
-  const selected = history.children[current].firstElementChild;
-  selected.setAttribute('aria-current', 'step');
-  const top = selected.offsetTop - 4;
-  const bottom = selected.offsetTop + selected.offsetHeight + 4;
-  if (top < history.scrollTop) history.scrollTop = top;
-  else if (bottom > history.scrollTop + history.clientHeight) history.scrollTop = bottom - history.clientHeight;
-  return selected;
-}
+const historyView = createHistoryView({
+  list: history, reset, tooltip: historyTooltip,
+  onSelect: id => select(id, '已选中历史状态', 'history'),
+  onReset: () => {
+    nodes = [initialNode];
+    select(0, '已清空推导历史并恢复起点', 'history');
+  },
+});
+const hideHistoryTooltip = historyView.hideTooltip;
+const renderHistory = () => historyView.render(nodes, current);
 
 function render() {
   renderString();
@@ -215,30 +181,6 @@ function cancelPick() {
   render();
   ruleButtons[rule].focus({ preventScroll: true });
 }
-history.addEventListener('click', event => {
-  const button = event.target.closest('[data-node]');
-  if (button) select(Number(button.dataset.node), '已选中历史状态', 'history');
-});
-reset.addEventListener('click', () => {
-  hideHistoryTooltip();
-  select(0, '已回到起点', 'history');
-});
-history.addEventListener('pointerover', event => {
-  const button = event.target.closest('[data-node]');
-  if (button && event.pointerType !== 'touch' && !button.contains(event.relatedTarget)) showHistoryTooltip(button);
-});
-history.addEventListener('pointerout', event => {
-  const button = event.target.closest('[data-node]');
-  if (button && !button.contains(event.relatedTarget)) hideHistoryTooltip();
-});
-history.addEventListener('focusin', event => {
-  const button = event.target.closest('[data-node]:focus-visible');
-  if (button) showHistoryTooltip(button);
-});
-history.addEventListener('focusout', hideHistoryTooltip);
-window.addEventListener('scroll', hideHistoryTooltip, { capture: true, passive: true });
-window.addEventListener('resize', hideHistoryTooltip);
-
 const help = get('help');
 const helpToggle = get('help-toggle');
 helpToggle.addEventListener('click', () => {

@@ -103,7 +103,7 @@ geb/
 │   └── chapters/
 │       ├── 00-intro/              # 序章的人物介绍、分页及互动
 │       ├── 01-mu-puzzle/          # 第一章的介绍和 MIU 工作台
-│       ├── 02-meaning-form/       # 第二章的编译、编码和 x86 执行工作台
+│       ├── 02-meaning-form/       # 第二章的 pq 工作台、意义透镜和汇编扩展
 │       ├── 03-figure-ground/      # 第三章的黑白鸟与 BWV 772 双声部工作台
 │       └── 04-chapter/            # 第四章空白框架，具体章名待定
 ├── shared/                        # 通用主题、章节版式和跨页面脚本
@@ -119,9 +119,11 @@ geb/
 └── dist/                          # 完整构建结果，不提交
 ```
 
-首页专用模块在 `src/home/`，章节源码在 `src/chapters/<编号-名称>/`。章节入口导入 `shared/geb.css` 和 `shared/chapter.css`，需要分页时再导入 `shared/chapter-tabs.js`。各章按需添加专用样式与互动。第一章的 `#mu-puzzle` 使用 `miu-rules.js` 校验四条规则和 256 字符上限，`miu.js` 管理位置选择和按字符串去重的历史记录。刷新同一标签页可继续操作，点击「重置」会选回 `MI`，此前的字符串仍可回溯。
+首页专用模块在 `src/home/`，章节源码在 `src/chapters/<编号-名称>/`。章节入口导入 `shared/geb.css` 和 `shared/chapter.css`，需要分页时再导入 `shared/chapter-tabs.js`。各章按需添加专用样式与互动。第一章的 `#mu-puzzle` 使用 `miu-rules.js` 校验四条规则和 256 字符上限，`miu.js` 管理位置选择和按字符串去重的历史记录。刷新同一标签页可继续操作，「推导历史」中的「清空」删除全部生成记录并恢复 `MI`，刷新后保持清空状态。第二章 pq 工作台采用同样的清空语义，并恢复初始字符串 `--q-p-`、公理输入和目标状态。
 
 Vite 自动发现各章 HTML 入口，`dist/` 包含所有已实现页面，可独立预览整个项目。发布脚本不自动清理历史产物，删除或改名页面时需检查旧发布文件。
+
+第二章主体使用 `pq-rules.js` 的横线数量三元组和 `BigInt` 精确表示字符串，不展开大数量横线，公理输入没有人为上限。`pq.js` 管理生成、增量合并动画、去重回溯、同标签页恢复和意义透镜。新横线保留 800ms 后，以 420ms 动画融入相邻块。透镜按住时替换、松开恢复，支持指针和键盘，并在失焦、取消指针或切后台时清除。第一、二章共用 `shared/symbol-workbench.css` 的工作台外观及 `shared/symbol-workbench.js` 的历史视图。原编译、编码和执行演示默认收起在「扩展：汇编语言」中，展开时才加载 `assembly.js`，收起时暂停执行。
 
 第三章的 `birds.js`、`music.js` 启用 JavaScript 类型检查，可在 `geb/` 中运行 `npx --yes --package typescript tsc --allowJs --noEmit --target ES2022 --module ESNext --moduleResolution bundler --resolveJsonModule src/chapters/03-figure-ground/main.js`。鸟图及 BWV 772 曲谱来源见 `src/chapters/03-figure-ground/SOURCES.md`。
 
