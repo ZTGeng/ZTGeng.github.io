@@ -7,7 +7,9 @@
   <script type="module" crossorigin src="/geb/assets/app/02-meaning-form.js"></script>
   <link rel="modulepreload" crossorigin href="/geb/assets/app/copyright.js">
   <link rel="modulepreload" crossorigin href="/geb/assets/app/symbol-workbench.js">
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/pq-rules.js">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/symbol-workbench.css">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/pq-rules.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/02-meaning-form.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/geb2.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/chapter.css">
@@ -42,7 +44,7 @@
               <code id="pq-axiom-formula" class="pq-formula">x-qxp-</code>
               <p id="pq-axiom-note" class="pq-rule-note">x 是描述模式的占位符，代表至少一条横线，两处 x 必须相同。</p>
               <div class="pq-axiom-controls">
-                <label for="pq-x">x 的横线数量<input id="pq-x" type="text" inputmode="numeric" pattern="[0-9]+" value="3" autocomplete="off" spellcheck="false" aria-describedby="pq-input-error"></label>
+                <label for="pq-x">x 的横线数量<input id="pq-x" type="text" inputmode="numeric" pattern="[0-9]+" value="1" autocomplete="off" spellcheck="false" aria-describedby="pq-input-error"></label>
                 <button type="submit" id="pq-generate">生成字符串</button>
               </div>
               <p id="pq-input-error" class="miu-notice" role="status"></p>

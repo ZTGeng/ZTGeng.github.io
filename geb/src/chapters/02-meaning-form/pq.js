@@ -1,6 +1,7 @@
 import '../../../shared/symbol-workbench.css';
 import { createHistoryView } from '../../../shared/symbol-workbench.js';
 import './pq.css';
+import { animateSymbolFusion } from '../../../shared/symbol-fusion.js';
 import { INITIAL_PQ, PQ_TARGETS, applyPqRule, hyphenLabel, isPqTheorem,
   parsePositiveInteger, pqAxiom, pqKey, pqLabel } from './pq-rules.js';
 
@@ -18,8 +19,6 @@ let lens = 'symbols';
 let heldLens;
 let mergeTimer;
 let animationVersion = 0;
-const insertionPause = 800;
-const fusionDuration = 420;
 
 function tile(text, kind, inserted = false) {
   const element = document.createElement('span');
@@ -194,35 +193,12 @@ get('apply').addEventListener('click', () => {
   remember(value, '已应用规则', !reducedMotion.matches);
   if (reducedMotion.matches) return;
   const version = animationVersion;
-  mergeTimer = setTimeout(() => {
-    if (version !== animationVersion) return;
-    for (const inserted of row.querySelectorAll('.pq-inserted')) {
-      const target = inserted.previousElementSibling;
-      const from = inserted.getBoundingClientRect();
-      const to = target.getBoundingClientRect();
-      target.classList.add('pq-merge-target');
-      inserted.animate([
-        { transform: 'translate(0, 0) scale(1)', opacity: 1 },
-        { transform: `translate(${to.x + to.width / 2 - from.x - from.width / 2}px, ${to.y + to.height / 2 - from.y - from.height / 2}px) scale(.6)`, opacity: 0 },
-      ], { duration: fusionDuration, easing: 'cubic-bezier(.4, 0, .2, 1)', fill: 'forwards' });
-    }
-    mergeTimer = setTimeout(() => {
-      if (version !== animationVersion) return;
-      const positions = new Map([...row.querySelectorAll('[data-slot]')]
-        .map(element => [element.dataset.slot, element.getBoundingClientRect()]));
-      renderTokens(row, nodes[current].value);
-      row.classList.add('pq-merging');
-      for (const element of row.querySelectorAll('[data-slot]')) {
-        const before = positions.get(element.dataset.slot);
-        const after = element.getBoundingClientRect();
-        element.animate([
-          { transform: `translate(${before.x - after.x}px, ${before.y - after.y}px)` },
-          { transform: 'translate(0, 0)' },
-        ], { duration: 280, easing: 'ease-out' });
-      }
-      mergeTimer = setTimeout(() => row.classList.remove('pq-merging'), 440);
-    }, fusionDuration);
-  }, insertionPause);
+  animateSymbolFusion({
+    row,
+    renderResult: () => renderTokens(row, nodes[current].value),
+    isCurrent: () => version === animationVersion,
+    schedule: (callback, delay) => { mergeTimer = setTimeout(callback, delay); },
+  });
 });
 
 for (const button of lensButtons) {

@@ -104,7 +104,7 @@ geb/
 │       ├── 00-intro/              # 序章的人物介绍、分页及互动
 │       ├── 01-mu-puzzle/          # 第一章的介绍和 MIU 工作台
 │       ├── 02-meaning-form/       # 第二章的 pq 工作台、意义透镜和汇编扩展
-│       ├── 03-figure-ground/      # 第三章的黑白鸟与 BWV 772 双声部工作台
+│       ├── 03-figure-ground/      # 第三章的 tq/C 工作台、黑白鸟与 BWV 772 双声部工作台
 │       └── 04-chapter/            # 第四章空白框架，具体章名待定
 ├── shared/                        # 通用主题、章节版式和跨页面脚本
 ├── assets/model/                  # 模型与诊断文件
@@ -124,6 +124,8 @@ geb/
 Vite 自动发现各章 HTML 入口，`dist/` 包含所有已实现页面，可独立预览整个项目。发布脚本不自动清理历史产物，删除或改名页面时需检查旧发布文件。
 
 第二章主体使用 `pq-rules.js` 的横线数量三元组和 `BigInt` 精确表示字符串，不展开大数量横线，公理输入没有人为上限。`pq.js` 管理生成、增量合并动画、去重回溯、同标签页恢复和意义透镜。新横线保留 800ms 后，以 420ms 动画融入相邻块。透镜按住时替换、松开恢复，支持指针和键盘，并在失焦、取消指针或切后台时清除。第一、二章共用 `shared/symbol-workbench.css` 的工作台外观及 `shared/symbol-workbench.js` 的历史视图。原编译、编码和执行演示默认收起在「扩展：汇编语言」中，展开时才加载 `assembly.js`，收起时暂停执行。
+
+第三章 `tq.js` 复用第二章工作台样式与共享历史视图，`tq-rules.js` 管理乘法和 C 定理规则。第二、三章共用 `shared/symbol-fusion.js` 的字块融合动画。`tests/tq.test.js` 覆盖非平凡因子限制、三个目标、无效状态、去重及大整数。
 
 第三章的 `birds.js`、`music.js` 启用 JavaScript 类型检查，可在 `geb/` 中运行 `npx --yes --package typescript tsc --allowJs --noEmit --target ES2022 --module ESNext --moduleResolution bundler --resolveJsonModule src/chapters/03-figure-ground/main.js`。鸟图及 BWV 772 曲谱来源见 `src/chapters/03-figure-ground/SOURCES.md`。
 

@@ -4,7 +4,8 @@
   --ink: #e8e4dc;
   --muted: #aaa8a3;
   --site-navigation-height: 44px;
-  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --site-font: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--site-font);
   color: var(--ink);
   background: var(--paper);
 }
