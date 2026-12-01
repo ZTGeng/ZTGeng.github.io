@@ -1,4 +1,9 @@
 import '../../../shared/geb.css';
 import '../../../shared/chapter.css';
 import '../../../shared/copyright.js';
+import '../../../shared/chapter-tabs.js';
+import '../../../shared/symbol-workbench.css';
+import '../02-meaning-form/pq.css';
 import './style.css';
+import './pq-pro.js';
+import './geometry.js';

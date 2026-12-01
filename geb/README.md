@@ -105,7 +105,8 @@ geb/
 │       ├── 01-mu-puzzle/          # 第一章的介绍和 MIU 工作台
 │       ├── 02-meaning-form/       # 第二章的 pq 工作台、意义透镜和汇编扩展
 │       ├── 03-figure-ground/      # 第三章的 tq/C 工作台、黑白鸟与 BWV 772 双声部工作台
-│       └── 04-chapter/            # 第四章空白框架，具体章名待定
+│       ├── 04-chapter/            # 第四章扩展 pq 系统与第五公设几何工作台
+│       └── 05-recursion/          # 第五章「递归结构与递归过程」空白框架
 ├── shared/                        # 通用主题、章节版式和跨页面脚本
 ├── assets/model/                  # 模型与诊断文件
 ├── assets/app/                    # 生成的浏览器资源
@@ -127,7 +128,9 @@ Vite 自动发现各章 HTML 入口，`dist/` 包含所有已实现页面，可�
 
 第三章 `tq.js` 复用第二章工作台样式与共享历史视图，`tq-rules.js` 管理乘法和 C 定理规则。第二、三章共用 `shared/symbol-fusion.js` 的字块融合动画。`tests/tq.test.js` 覆盖非平凡因子限制、三个目标、无效状态、去重及大整数。
 
-第三章的 `birds.js`、`music.js` 启用 JavaScript 类型检查，可在 `geb/` 中运行 `npx --yes --package typescript tsc --allowJs --noEmit --target ES2022 --module ESNext --moduleResolution bundler --resolveJsonModule src/chapters/03-figure-ground/main.js`。鸟图及 BWV 772 曲谱来源见 `src/chapters/03-figure-ground/SOURCES.md`。
+第四章「一致性、完备性与几何学」复用第二章的 pq 基础规则及共享工作台、历史和动画，独立扩展第二种公理及三种按住解释。推导历史包含两条初始公理，保存证明父节点并在恢复时重放验证。几何工作台使用解析 SVG，无新增运行时依赖，包含固定点/直线的欧氏、椭圆和庞加莱圆盘模型。模型公式、术语与来源见 `src/chapters/04-chapter/SOURCES.md`。
+
+第三章的 `birds.js`、`music.js` 及第四章的脚本启用 JavaScript 类型检查，可在 `geb/` 中运行 `npx --yes --package typescript@5.9.3 tsc --allowJs --noEmit --target ES2022 --module ESNext --moduleResolution bundler --resolveJsonModule src/chapters/03-figure-ground/main.js src/chapters/04-chapter/main.js`。鸟图及 BWV 772 曲谱来源见 `src/chapters/03-figure-ground/SOURCES.md`。
 
 第三方依赖统一使用 npm 和 package-lock.json 管理，由 Vite 打包为本地静态资源，不另建手动 vendor/。每章只导入自身所需依赖；shared/ 保留自行编写的跨页面代码，首页专用样式已移到 src/home/style.css。素材按需添加，记录来源与授权。
 

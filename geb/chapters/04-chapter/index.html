@@ -3,8 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>第四章 · G.E.B.</title>
-  <script type="module" crossorigin src="/geb/assets/app/copyright.js"></script>
+  <title>一致性、完备性与几何学 · G.E.B.</title>
+  <script type="module" crossorigin src="/geb/assets/app/04-chapter.js"></script>
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/copyright.js">
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/chapter-tabs.js">
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/symbol-workbench.js">
+  <link rel="modulepreload" crossorigin href="/geb/assets/app/pq-rules.js">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/symbol-workbench.css">
+  <link rel="stylesheet" crossorigin href="/geb/assets/app/pq-rules.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/04-chapter.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/geb2.css">
   <link rel="stylesheet" crossorigin href="/geb/assets/app/chapter.css">
@@ -14,17 +20,167 @@
     <a class="geb-home-link" href="/geb/" aria-label="返回 G.E.B. 首页">G.E.B.</a>
     <a class="site-home-link" href="/">返回网站首页</a>
   </nav>
-  <main class="chapter-page">
+  <main class="chapter-page consistency-page">
     <header class="chapter-heading">
       <p class="chapter-number">第四章 · 04</p>
-      <h1>第四章</h1>
+      <h1>一致性、完备性与几何学</h1>
+      <p class="chapter-lead"><strong>公理与解释，如何影响形式系统的一致性与完备性？</strong></p>
     </header>
 
-    <div class="chapter-content"></div>
+    <div class="chapter-content">
+      <div class="chapter-prose">
+        <p>本章进一步讨论形式系统与数学真理的关系。通过扩展第二章的 pq 系统，我们将看到增加公理与改变解释如何影响定理的意义，以及定理与真命题之间的对应。随后借助欧几里得几何与非欧几何，展示公理和基本概念如何构成不同的数学体系。</p>
+      </div>
+
+      <section class="chapter-section" aria-labelledby="pq-section-title">
+        <div class="chapter-reading">
+          <h2>一致性、可靠性与完备性</h2>
+          <div class="chapter-prose">
+            <p>形式系统与数学真理之间的关系，可以从两个方面考察：<strong>系统生成的定理是否都是真的？它能否证明所有可以表达的真命题？</strong></p>
+            <h3>一致性（Consistency）</h3>
+            <p>本书从数学解释出发，区分两种一致性：</p>
+            <ul>
+              <li><strong>外部一致性</strong>：所有定理在预期解释下都是真的。例如，加法系统生成的每条等式都正确。</li>
+              <li><strong>内部一致性</strong>：所有定理能够在某种解释下同时成立，彼此不矛盾。例如，若系统同时断言“2 = 1 + 1”和“2 ≠ 1 + 1”，就不具有内部一致性。</li>
+            </ul>
+            <p><strong>外部一致性蕴含内部一致性，反之不成立。</strong> 如果所有定理都是真的，它们自然不会互相矛盾；但一组命题即使彼此不矛盾，也可能包含错误的命题。</p>
+            <h3>完备性（Completeness）</h3>
+            <p>系统能够证明<strong>所有可以用其语言表达的真命题</strong>。例如，第二章的 pq 系统能够生成所有两个正整数相加的正确等式，因此是完备的。</p>
+            <p>完备性只针对系统能够表达的命题。pq 系统无法表达三个加数的等式，并不影响它在原有语言范围内的完备性。</p>
+          </div>
+          <details class="pq-decision-details chapter-explanation">
+            <summary>原书与现代逻辑术语的差异</summary>
+            <p>现代数理逻辑通常区分：</p>
+            <ul>
+              <li><strong>一致性（Consistency）</strong>：系统不能同时证明一个命题及其否定。在一定条件下，相当于本书的内部一致性。</li>
+              <li><strong>可靠性（Soundness）</strong>：所有定理在指定解释下都是真的，对应本书的外部一致性。</li>
+              <li><strong>完备性（Completeness）</strong>：所有可表达的真命题都能被证明。</li>
+            </ul>
+            <p>可靠性蕴含一致性，但一致性不保证可靠性。这里的完备性针对指定解释中的真命题；一阶逻辑的语义完备性则针对所有模型中都成立的逻辑后承，二者的范围不同。</p>
+            <p>下面表格中的“一致性”均指<strong>外部一致性</strong>。某条定理在加法解释下为假，说明系统对这一解释不可靠，并不构成严格逻辑一致性被破坏的证明；pq 语言本身也没有否定符号。</p>
+          </details>
+        </div>
+
+        <div class="chapter-reading">
+          <h2 id="pq-section-title">修改后的 pq 系统</h2>
+          <div class="chapter-prose">
+            <p>第二章的 pq 系统可以生成正确的加法等式。现在保留原有公理和推导规则，通过增加一种公理模式来扩展系统。</p>
+            <p><strong>增加公理可以生成更多定理，但新增定理在原有解释下不一定成立。</strong> 改变符号的解释，不会影响系统能够生成哪些定理，却可能改变其一致性与完备性。</p>
+          </div>
+        </div>
+
+        <section id="pro-workbench" class="miu-puzzle pq-workbench pro-workbench" aria-labelledby="pro-title">
+          <header class="miu-header"><h2 id="pro-title">pq 系统工作台 Pro</h2><span class="pq-alphabet" aria-label="三个符号 p、q 和横线">p · q · -</span></header>
+          <div class="miu-layout">
+            <div class="miu-work">
+              <form id="pro-axiom" class="pq-axiom" novalidate aria-labelledby="pro-axiom-title">
+                <h3 id="pro-axiom-title">公理模式</h3>
+                <div class="miu-rules pro-axioms" role="group" aria-label="选择公理模式">
+                  <button type="button" data-pro-axiom="original" aria-pressed="false"><span class="miu-rule-name">原公理</span><code id="pro-original-formula" class="pq-formula">x-qxp-</code></button>
+                  <button type="button" data-pro-axiom="new" aria-pressed="true"><span class="miu-rule-name">新增公理</span><code id="pro-new-formula" class="pq-formula">xqxp-</code><span class="new-badge">NEW</span></button>
+                </div>
+                <p class="pq-rule-note">x 是模式占位符，代表至少一条横线；两处 x 必须相同。</p>
+                <div class="pq-axiom-controls">
+                  <label for="pro-x">x 的横线数量<input id="pro-x" type="text" inputmode="numeric" pattern="[0-9]+" value="1" autocomplete="off" spellcheck="false" aria-describedby="pro-input-error"></label>
+                  <button type="submit" id="pro-generate">生成字符串</button>
+                </div>
+                <p id="pro-input-error" class="miu-notice" role="status"></p>
+              </form>
+              <div class="pq-rule-area">
+                <div class="miu-row miu-rule-heading"><h3>应用规则</h3></div>
+                <p class="pq-rule-note">对已得到的定理应用下列规则。x、y、z 代表三组非空横线。</p>
+                <div class="miu-rules"><button type="button" id="pro-apply"><span class="miu-rule-name">在第一组和最后一组各加一条横线</span><code id="pro-rule-formula" class="pq-formula">xqypz → x-qypz-</code></button></div>
+              </div>
+              <section class="miu-string-panel" aria-labelledby="pro-string-label">
+                <div class="miu-row"><h3 id="pro-string-label">当前字符串</h3><span id="pro-length" class="pq-length">5 字符</span></div>
+                <div id="pro-string" class="miu-string" role="group" aria-label="- q - p -"></div>
+                <p class="pq-rule-note">四条及以上的横线缩写为 -数量-；数字只是界面缩写。</p>
+                <p id="pro-truth" class="pro-truth chapter-explanation" role="status"></p>
+              </section>
+              <p id="pro-status" class="miu-sr" role="status" aria-live="polite"></p>
+            </div>
+            <aside class="miu-history" aria-labelledby="pro-history-label">
+              <div class="miu-row"><h3 id="pro-history-label">推导历史</h3><button type="button" id="pro-reset" class="miu-quiet">清空</button></div>
+              <ol id="pro-history" class="miu-history-list"></ol>
+            </aside>
+          </div>
+          <div id="pro-history-tooltip" class="miu-history-tooltip" aria-hidden="true" hidden></div>
+        </section>
+
+        <div class="interpretation-reading">
+          <div class="pq-lenses pro-lenses" role="group" aria-label="按住查看数学解释">
+            <button type="button" data-pro-lens="addition" aria-pressed="false">按住查看解释：加法等式</button>
+            <button type="button" data-pro-lens="inequality" aria-pressed="false">按住查看解释：小于等于</button>
+            <button type="button" data-pro-lens="either" aria-pressed="false">按住查看解释：等于或 +1 后等于</button>
+          </div>
+          <p class="chapter-explanation interpretation-scope">按住时显示解释，松开恢复符号；也支持按住空格或回车。下表的“一致性”指外部一致性。</p>
+          <div class="chapter-tabs interpretation-tabs" role="tablist" aria-label="数学解释说明">
+            <button type="button" id="addition-tab" class="chapter-tab" role="tab" aria-selected="true" aria-controls="addition-panel">加法等式</button>
+            <button type="button" id="inequality-tab" class="chapter-tab" role="tab" aria-selected="false" aria-controls="inequality-panel" tabindex="-1">小于等于</button>
+            <button type="button" id="either-tab" class="chapter-tab" role="tab" aria-selected="false" aria-controls="either-panel" tabindex="-1">等于或 +1 后等于</button>
+          </div>
+          <div id="addition-panel" class="chapter-panel interpretation-panel" role="tabpanel" aria-labelledby="addition-tab" tabindex="0">
+            <div class="chapter-prose"><p>将 <code>p</code> 解释为 <code>+</code>，将 <code>q</code> 解释为 <code>=</code>。</p><p>新增公理使系统能够生成错误的加法等式，因此失去了外部一致性。不过，原系统的全部正确等式依然可以生成，没有遗漏真命题。</p></div>
+            <table class="property-table"><caption>加法等式解释下的性质</caption><thead><tr><th scope="col">性质</th><th scope="col">结果</th></tr></thead><tbody><tr><th scope="row">一致性</th><td class="property-no" aria-label="不满足">✗</td></tr><tr><th scope="row">完备性</th><td class="property-yes" aria-label="满足">✓</td></tr></tbody></table>
+          </div>
+          <div id="inequality-panel" class="chapter-panel interpretation-panel" role="tabpanel" aria-labelledby="inequality-tab" tabindex="0" hidden>
+            <div class="chapter-prose"><p>将 <code>p</code> 解释为 <code>+</code>，将 <code>q</code> 解释为 <code>≤</code>。</p><p>此时所有定理都是真的，一致性恢复了。但系统无法生成某些真实的不等式，例如 <code>1 ≤ 2 + 3</code>。</p></div>
+            <table class="property-table"><caption>小于等于解释下的性质</caption><thead><tr><th scope="col">性质</th><th scope="col">结果</th></tr></thead><tbody><tr><th scope="row">一致性</th><td class="property-yes" aria-label="满足">✓</td></tr><tr><th scope="row">完备性</th><td class="property-no" aria-label="不满足">✗</td></tr></tbody></table>
+          </div>
+          <div id="either-panel" class="chapter-panel interpretation-panel" role="tabpanel" aria-labelledby="either-tab" tabindex="0" hidden>
+            <div class="chapter-prose"><p>将 <code>p</code> 解释为 <code>+</code>，将 <code>q</code> 解释为：<strong>左侧等于右侧，或左侧加 1 后等于右侧</strong>。</p><p>所有定理都符合这一关系，而且所有满足该关系、能够用系统语言表达的真命题，都可以生成。</p></div>
+            <table class="property-table"><caption>等于或 +1 后等于解释下的性质</caption><thead><tr><th scope="col">性质</th><th scope="col">结果</th></tr></thead><tbody><tr><th scope="row">一致性</th><td class="property-yes" aria-label="满足">✓</td></tr><tr><th scope="row">完备性</th><td class="property-yes" aria-label="满足">✓</td></tr></tbody></table>
+          </div>
+          <p class="chapter-prose">三种解释下，公理、规则和定理集合始终不变。改变的只是符号的数学意义，却使系统表现出不同的一致性与完备性。</p>
+        </div>
+      </section>
+
+      <section class="chapter-section" aria-labelledby="geometry-title">
+        <div class="chapter-reading">
+          <h2 id="geometry-title">公理与几何学</h2>
+          <div class="chapter-prose"><p>修改后的 pq 系统展示了公理与解释之间的关系。几何学提供了一个更深刻的例子。</p><p>欧几里得几何建立在一组公理和公设之上。数学家们曾试图证明，其中的第五公设——平行公设——可以由其他公设推导出来。然而，人们最终发现，平行公设具有独立性。采用不同的平行关系，可以建立欧氏几何与非欧几何等不同的数学体系。</p></div>
+        </div>
+        <section id="geometry-workbench" class="geometry-workbench" aria-labelledby="geometry-workbench-title">
+          <header class="geometry-heading"><h3 id="geometry-workbench-title">第五公设几何工作台</h3><button type="button" id="geometry-reset">重置方向</button></header>
+          <p class="geometry-problem">给定一条直线 L，以及不在 L 上的点 P，经过 P 可以作多少条不与 L 相交的直线？</p>
+          <div class="geometry-tabs" role="tablist" aria-label="选择几何体系">
+            <button type="button" id="euclidean-tab" class="chapter-tab" role="tab" aria-selected="true" aria-controls="geometry-canvas-panel" data-geometry="euclidean">欧氏几何</button>
+            <button type="button" id="elliptic-tab" class="chapter-tab" role="tab" aria-selected="false" aria-controls="geometry-canvas-panel" data-geometry="elliptic" tabindex="-1">椭圆几何</button>
+            <button type="button" id="hyperbolic-tab" class="chapter-tab" role="tab" aria-selected="false" aria-controls="geometry-canvas-panel" data-geometry="hyperbolic" tabindex="-1">双曲几何</button>
+          </div>
+          <div id="geometry-canvas-panel" role="tabpanel" aria-labelledby="euclidean-tab">
+            <div class="geometry-layout">
+              <div class="geometry-stage">
+                <svg id="geometry-canvas" viewBox="0 0 640 430" tabindex="0" role="group" aria-label="几何画布；拖动旋转候选直线，也可用左右方向键调整" aria-describedby="geometry-operation"></svg>
+                <div class="geometry-legend" aria-hidden="true"><span class="reference-legend">参考直线 L</span><span class="candidate-legend">过 P 的候选直线</span></div>
+              </div>
+              <div class="geometry-information">
+                <dl class="geometry-facts">
+                  <div><dt>当前体系</dt><dd id="geometry-system">欧氏几何</dd></div>
+                  <div><dt>点</dt><dd id="geometry-point">平面上的位置</dd></div>
+                  <div><dt>直线</dt><dd id="geometry-line">向两端无限延伸的欧氏直线</dd></div>
+                  <div class="geometry-count"><dt>经过 P 且不与 L 相交</dt><dd id="geometry-count">恰好 1 条</dd></div>
+                </dl>
+                <p id="geometry-result" class="geometry-result" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="geometry-controls"><label for="geometry-angle">候选线方向 <output id="geometry-angle-value" for="geometry-angle">20°</output></label><input id="geometry-angle" type="range" min="-90" max="90" step="1" value="20" aria-describedby="geometry-operation"></div>
+            <p id="geometry-operation" class="chapter-explanation geometry-note">拖动画布或调节方向杆，旋转过 P 的候选线。L 和 P 固定；画布支持方向键、Home 和 End。</p>
+            <p id="geometry-model-note" class="chapter-explanation geometry-note"></p>
+          </div>
+        </section>
+        <p class="chapter-prose">在这些体系中，“点”“直线”等基本术语可以具有不同的解释，平行线的性质也随之改变。<strong>不同的公理体系可以各自保持一致，即使它们得出了不同的数学结论。</strong></p>
+      </section>
+
+      <section class="chapter-reading" aria-labelledby="boundary-title">
+        <h2 id="boundary-title">形式系统的边界</h2>
+        <div class="chapter-prose"><p>修改后的 pq 系统表明，改变解释会影响定理与真命题之间的对应关系。非欧几何则表明，采用不同的公理与数学模型，可以建立不同而自洽的数学体系。</p><p>简单的形式系统可以同时满足一致性与完备性，但它们的表达能力也相对有限。当形式系统试图描述更丰富的数学内容，例如自然数的算术时，便会面临更深刻的限制。</p><p>这些限制最终将由<strong>哥德尔不完备性定理</strong>揭示。</p></div>
+      </section>
+    </div>
 
     <nav class="chapter-navigation" aria-label="章节导航">
       <a class="chapter-link" href="/geb/chapters/03-figure-ground/"><span>上一章</span><span><span aria-hidden="true">←</span> 图形与衬底</span></a>
-      <a class="chapter-link" href="/geb/404.html"><span>下一章</span><span aria-hidden="true">→</span></a>
+      <a class="chapter-link" href="/geb/chapters/05-recursion/"><span>下一章</span><span>递归结构与递归过程 <span aria-hidden="true">→</span></span></a>
     </nav>
   </main>
   <footer>© 2014–<span id="copyright-year">2026</span> <a href="/">@ztgeng</a>. All rights reserved.</footer>
