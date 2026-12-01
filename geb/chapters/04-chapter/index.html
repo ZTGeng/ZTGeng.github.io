@@ -57,7 +57,6 @@
               <li><strong>完备性（Completeness）</strong>：所有可表达的真命题都能被证明。</li>
             </ul>
             <p>可靠性蕴含一致性，但一致性不保证可靠性。这里的完备性针对指定解释中的真命题；一阶逻辑的语义完备性则针对所有模型中都成立的逻辑后承，二者的范围不同。</p>
-            <p>下面表格中的“一致性”均指<strong>外部一致性</strong>。某条定理在加法解释下为假，说明系统对这一解释不可靠，并不构成严格逻辑一致性被破坏的证明；pq 语言本身也没有否定符号。</p>
           </details>
         </div>
 
@@ -95,7 +94,6 @@
                 <div class="miu-row"><h3 id="pro-string-label">当前字符串</h3><span id="pro-length" class="pq-length">5 字符</span></div>
                 <div id="pro-string" class="miu-string" role="group" aria-label="- q - p -"></div>
                 <p class="pq-rule-note">四条及以上的横线缩写为 -数量-；数字只是界面缩写。</p>
-                <p id="pro-truth" class="pro-truth chapter-explanation" role="status"></p>
               </section>
               <p id="pro-status" class="miu-sr" role="status" aria-live="polite"></p>
             </div>
@@ -113,7 +111,6 @@
             <button type="button" data-pro-lens="inequality" aria-pressed="false">按住查看解释：小于等于</button>
             <button type="button" data-pro-lens="either" aria-pressed="false">按住查看解释：等于或 +1 后等于</button>
           </div>
-          <p class="chapter-explanation interpretation-scope">按住时显示解释，松开恢复符号；也支持按住空格或回车。下表的“一致性”指外部一致性。</p>
           <div class="chapter-tabs interpretation-tabs" role="tablist" aria-label="数学解释说明">
             <button type="button" id="addition-tab" class="chapter-tab" role="tab" aria-selected="true" aria-controls="addition-panel">加法等式</button>
             <button type="button" id="inequality-tab" class="chapter-tab" role="tab" aria-selected="false" aria-controls="inequality-panel" tabindex="-1">小于等于</button>
@@ -122,6 +119,7 @@
           <div id="addition-panel" class="chapter-panel interpretation-panel" role="tabpanel" aria-labelledby="addition-tab" tabindex="0">
             <div class="chapter-prose"><p>将 <code>p</code> 解释为 <code>+</code>，将 <code>q</code> 解释为 <code>=</code>。</p><p>新增公理使系统能够生成错误的加法等式，因此失去了外部一致性。不过，原系统的全部正确等式依然可以生成，没有遗漏真命题。</p></div>
             <table class="property-table"><caption>加法等式解释下的性质</caption><thead><tr><th scope="col">性质</th><th scope="col">结果</th></tr></thead><tbody><tr><th scope="row">一致性</th><td class="property-no" aria-label="不满足">✗</td></tr><tr><th scope="row">完备性</th><td class="property-yes" aria-label="满足">✓</td></tr></tbody></table>
+            <p class="chapter-explanation interpretation-scope">某些定理在加法解释下为假，但它们仍由公理和规则合法推出；形式推导的有效性不依赖这一解释。</p>
           </div>
           <div id="inequality-panel" class="chapter-panel interpretation-panel" role="tabpanel" aria-labelledby="inequality-tab" tabindex="0" hidden>
             <div class="chapter-prose"><p>将 <code>p</code> 解释为 <code>+</code>，将 <code>q</code> 解释为 <code>≤</code>。</p><p>此时所有定理都是真的，一致性恢复了。但系统无法生成某些真实的不等式，例如 <code>1 ≤ 2 + 3</code>。</p></div>
@@ -132,6 +130,7 @@
             <table class="property-table"><caption>等于或 +1 后等于解释下的性质</caption><thead><tr><th scope="col">性质</th><th scope="col">结果</th></tr></thead><tbody><tr><th scope="row">一致性</th><td class="property-yes" aria-label="满足">✓</td></tr><tr><th scope="row">完备性</th><td class="property-yes" aria-label="满足">✓</td></tr></tbody></table>
           </div>
           <p class="chapter-prose">三种解释下，公理、规则和定理集合始终不变。改变的只是符号的数学意义，却使系统表现出不同的一致性与完备性。</p>
+          <p class="chapter-explanation interpretation-scope">这里的“一致性”均指<strong>外部一致性</strong>。在现代逻辑术语中应该理解为<strong>可靠性</strong>（Soundness）。</p>
         </div>
       </section>
 

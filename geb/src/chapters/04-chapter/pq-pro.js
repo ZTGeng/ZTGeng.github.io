@@ -103,12 +103,11 @@ function render(expanded = false, preserveScroll = false) {
   for (const element of lensButtons) element.setAttribute('aria-pressed', String(/** @type {HTMLElement} */ (element).dataset.proLens === lens));
   for (const element of axiomButtons) element.setAttribute('aria-pressed', String(/** @type {HTMLElement} */ (element).dataset.proAxiom === axiom));
   const q = relation(lens);
-  get('original-formula').textContent = lens === 'symbols' ? 'x-qxp-' : `(x + 1) ${q} x + 1`;
-  get('new-formula').textContent = lens === 'symbols' ? 'xqxp-' : `x ${q} x + 1`;
+  get('original-formula').textContent = lens === 'symbols' ? 'x-qxp-'
+    : lens === 'either' ? '(x+1) = x+1 或 (x+1)+1 = x+1' : `(x + 1) ${q} x + 1`;
+  get('new-formula').textContent = lens === 'symbols' ? 'xqxp-'
+    : lens === 'either' ? 'x = x+1 或 x+1 = x+1' : `x ${q} x + 1`;
   get('rule-formula').textContent = lens === 'symbols' ? 'xqypz → x-qypz-' : `x ${q} y + z → (x + 1) ${q} y + (z + 1)`;
-  get('truth').textContent = lens === 'symbols' ? '' : isTrueUnder(value, lens)
-    ? '当前定理在这一解释下为真。' : '当前定理在加法解释下为假；形式推导仍然有效。';
-  get('truth').classList.toggle('is-false', lens === 'addition' && !isTrueUnder(value, lens));
 }
 function save() { try { sessionStorage.setItem(storageKey, proof.serialize()); } catch { /* Storage is optional. */ } }
 /** @param {string} announcement @param {boolean} [focus] @param {boolean} [expanded] */

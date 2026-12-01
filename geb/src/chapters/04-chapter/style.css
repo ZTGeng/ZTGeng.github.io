@@ -37,9 +37,7 @@
 .pro-axioms button > .new-badge { position: absolute; top: 7px; right: 7px; }
 .pro-workbench .miu-history-list button > .new-badge { color: #bfddcf; font-size: 9px; }
 .pro-workbench #pro-generate { padding: 5px 12px; }
-.pro-workbench #pro-input-error:empty, .pro-workbench .pro-truth:empty { display: none; }
-.pro-workbench .pro-truth { margin-top: 10px; color: var(--active); }
-.pro-workbench .pro-truth.is-false { color: var(--error); }
+.pro-workbench #pro-input-error:empty { display: none; }
 .pro-workbench .miu-string-panel .miu-row { align-items: flex-start; }
 .pro-workbench .miu-string-panel .pq-length { max-width: 70%; }
 .pro-workbench #pro-string-label { flex-shrink: 0; }
