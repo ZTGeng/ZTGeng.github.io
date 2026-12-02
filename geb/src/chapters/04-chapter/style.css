@@ -80,7 +80,6 @@
 .geometry-disk { fill: #1d242b; }
 .geometry-point { fill: var(--ink); stroke: #191b20; stroke-width: 2; }
 .geometry-antipode { fill: #191b20; stroke: var(--ink); stroke-dasharray: 2 2; }
-.geometry-handle { fill: var(--candidate); r: 5; }
 .geometry-intersection { fill: var(--reference); stroke: #191b20; stroke-width: 2; }
 .geometry-ideal { fill: #191b20; stroke: var(--candidate); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .geometry-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 18px; padding: 0 12px 16px; color: var(--muted); font-size: 12px; }

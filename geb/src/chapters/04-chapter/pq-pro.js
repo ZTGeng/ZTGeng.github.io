@@ -107,7 +107,9 @@ function render(expanded = false, preserveScroll = false) {
     : lens === 'either' ? '(x+1) = x+1 或 (x+1)+1 = x+1' : `(x + 1) ${q} x + 1`;
   get('new-formula').textContent = lens === 'symbols' ? 'xqxp-'
     : lens === 'either' ? 'x = x+1 或 x+1 = x+1' : `x ${q} x + 1`;
-  get('rule-formula').textContent = lens === 'symbols' ? 'xqypz → x-qypz-' : `x ${q} y + z → (x + 1) ${q} y + (z + 1)`;
+  get('rule-formula').textContent = lens === 'symbols' ? 'xqypz → x-qypz-'
+    : lens === 'either' ? 'x = y+z 或 x+1 = y+z → (x+1) = y+(z+1) 或 (x+1)+1 = y+(z+1)'
+      : `x ${q} y + z → (x + 1) ${q} y + (z + 1)`;
 }
 function save() { try { sessionStorage.setItem(storageKey, proof.serialize()); } catch { /* Storage is optional. */ } }
 /** @param {string} announcement @param {boolean} [focus] @param {boolean} [expanded] */

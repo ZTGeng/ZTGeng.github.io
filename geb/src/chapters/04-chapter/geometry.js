@@ -22,7 +22,7 @@ const screen = point => [originX + scale * point[0], originY - scale * point[1]]
 
 const descriptions = {
   euclidean: { system: '欧氏几何', point: '平面上的位置', line: '向两端无限延伸的欧氏直线', count: '恰好 1 条',
-    note: '普通欧氏直线向两端无限延伸；交点可能在画布之外。接近平行方向时会自动吸附。' },
+    note: '普通欧氏直线向两端无限延伸；交点可能在画布之外。' },
   elliptic: { system: '椭圆几何', point: '球面上一对对径点，视为同一个点', line: '球面大圆，对径点两两认同', count: '0 条',
     note: '球面是直观表示：严格的椭圆几何把一对对径点视为同一个点。图中的 P₁、P₂ 表示同一个 P；两大圆的两个对径交点也只算一个交点。虚线表示球面背面。椭圆几何还调整了点与直线的全局约定，并非只替换欧氏第五公设。' },
   hyperbolic: { system: '双曲几何', point: '庞加莱圆盘内部的位置', line: '与边界正交的圆弧，或经过圆心的直径', count: '无穷多条',
@@ -120,11 +120,10 @@ function drawDisk() {
   const relation = diskRelation(DISK_REFERENCE, line);
   setResult(relation.intersects ? '在圆盘内部相交' : relation.kind === 'asymptotic' ? '不相交 · 仅共用理想端点' : '不相交 · 无共同理想端点', !relation.intersects);
   const markers = line.endpoints.map(([x, y]) => `<circle class="geometry-ideal" cx="${x}" cy="${y}" r="0.022"/>`).join('');
-  const handle = diskAutomorphism(DISK_POINT, [0.45 * Math.cos(angles.hyperbolic * Math.PI / 180), 0.45 * Math.sin(angles.hyperbolic * Math.PI / 180)]);
   return `<circle class="geometry-disk" cx="${originX}" cy="${originY}" r="${scale}"/>
     <g transform="translate(${originX},${originY}) scale(${scale},${-scale})"><path class="geometry-reference" d="${diskPath(DISK_REFERENCE)}"/>
     <path class="geometry-candidate${relation.intersects ? '' : ' is-parallel'}" d="${diskPath(line)}"/>${markers}</g>
-    ${pointMarkup(DISK_POINT, 'P')}${pointMarkup(handle, '', 'geometry-handle')}
+    ${pointMarkup(DISK_POINT, 'P')}
     ${relation.intersection ? intersectionMarkup(relation.intersection) : ''}
     <text class="geometry-reference-label" x="${originX + scale - 35}" y="${originY - 14}">L</text>`;
 }
