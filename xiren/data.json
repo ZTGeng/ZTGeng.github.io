@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-09-27",
+  "updatedAt": "2026-12-12",
   "notes": [
-    "以四季百度百科的节目表和嘉宾表为主，补充一喜、二喜各25组初舞台名单；百科并非完整片尾演职员表，未列出的助演和部分作品仍可能缺失。",
+    "以五季百度百科的节目表和嘉宾表为主，补充一喜、二喜各25组初舞台名单；百科并非完整片尾演职员表，未列出的助演和部分作品仍可能缺失。",
     "作品标注个人署名、小队署名或大团署名；团体署名按该季正式成员关联，不代表百科逐人确认出场。",
     "喜一部分合作赛仅列出大团和嘉宾；导入时默认假设该大团全员参演，人工核实后可删除未参演者的作品关联。",
-    "一喜小队名称及缺失初舞台补充自维基百科，二喜缺失初舞台补充自当贝市场节目单，补充作品均标明各自来源。"
+    "一喜小队名称及缺失初舞台补充自维基百科，二喜缺失初舞台补充自当贝市场节目单，补充作品均标明各自来源。",
+    "喜三当前收录20组竞演小队、观众不代表、后援团及已公布的作品。"
   ],
   "seasons": [
     {
@@ -35,6 +36,13 @@
       "tag": "喜二",
       "year": 2025,
       "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%BA%8C%E5%AD%A3/65010962"
+    },
+    {
+      "id": "xi3",
+      "name": "喜人奇妙夜3",
+      "tag": "喜三",
+      "year": 2026,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
     }
   ],
   "people": [
@@ -156,6 +164,36 @@
       ]
     },
     {
+      "id": "p-于奥",
+      "name": "于奥",
+      "aliases": [],
+      "gender": "女",
+      "baike": "https://baike.baidu.com/item/%E4%BA%8E%E5%A5%A5/61990985",
+      "avatar": {
+        "url": "./avatars/4b9f48435e1d0f4bafec88a5.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E4%BA%8E%E5%A5%A5/61990985",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f08202c5bc925a5cfbfbedab64aec1?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "嘉宾",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
+        }
+      ]
+    },
+    {
       "id": "p-于莎莎",
       "name": "于莎莎",
       "aliases": [],
@@ -168,7 +206,9 @@
       },
       "tags": [
         "演员",
-        "喜一"
+        "喜一",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -213,6 +253,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -648,7 +700,8 @@
         "演员",
         "一喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -802,6 +855,23 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "心想思成"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -823,7 +893,9 @@
         "二喜",
         "喜一",
         "喜二",
-        "脱口秀演员"
+        "脱口秀演员",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -996,6 +1068,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -1013,7 +1097,8 @@
       "tags": [
         "演员",
         "喜一",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -1052,6 +1137,23 @@
             {
               "workId": "xi1-3-12",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "高颖刘洋2"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
+              "creditType": "助演"
             }
           ]
         }
@@ -1804,7 +1906,9 @@
         "一喜",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -1975,6 +2079,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -2216,6 +2332,41 @@
       ]
     },
     {
+      "id": "p-周放",
+      "name": "周放",
+      "aliases": [],
+      "gender": "女",
+      "baike": "https://baike.baidu.com/item/%E5%91%A8%E6%94%BE/3980",
+      "avatar": {
+        "url": "./avatars/4a53cd04443b1464d70ba6b4.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E5%91%A8%E6%94%BE/3980",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/a5c27d1ed21b0ef41bd5e3f3b09446da81cb39db9044?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "这周放谢泳一马"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
+              "creditType": "助演"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "p-周易铎",
       "name": "周易铎",
       "aliases": [],
@@ -2362,7 +2513,8 @@
         "一喜",
         "嘉宾",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -2513,6 +2665,27 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "闪不宁"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-8",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-10",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -2608,7 +2781,8 @@
         "二喜",
         "嘉宾",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -2798,6 +2972,31 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "李真豆"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-3",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-9",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -2960,6 +3159,41 @@
       ]
     },
     {
+      "id": "p-姚尧",
+      "name": "姚尧",
+      "aliases": [],
+      "gender": "女",
+      "baike": "https://baike.baidu.com/item/%E5%A7%9A%E5%B0%A7/63235251",
+      "avatar": {
+        "url": "./avatars/40dfa116cf161efdcbed3a5b.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E5%A7%9A%E5%B0%A7/63235251",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7cad55e731fe51fbe096b637c46?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "摇出小心心"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-7",
+              "creditType": "小队署名"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "p-姜牟远健",
       "name": "姜牟远健",
       "aliases": [],
@@ -2973,7 +3207,8 @@
       "tags": [
         "演员",
         "二喜",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -3043,6 +3278,70 @@
               "creditType": "小队署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "美美姜姜"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-9",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-10",
+              "creditType": "助演"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-姜理潇",
+      "name": "姜理潇",
+      "aliases": [],
+      "gender": "男",
+      "baike": "https://baike.baidu.com/item/%E5%A7%9C%E7%90%86%E6%BD%87/70007632",
+      "avatar": {
+        "url": "./avatars/ba2e5337c7b3a5ff02d28aff.png",
+        "sourceUrl": "https://baike.baidu.com/item/%E5%A7%9C%E7%90%86%E6%BD%87/70007632",
+        "originalUrl": "https://bkssl.bdimg.com/cms/static/baike.png"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小帅宝"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-2",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-10",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -3061,7 +3360,8 @@
         "演员",
         "喜一",
         "嘉宾",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -3130,6 +3430,27 @@
             {
               "workId": "xi2-3-13",
               "creditType": "个人署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "美美姜姜"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-9",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -3533,6 +3854,36 @@
       ]
     },
     {
+      "id": "p-宋佳",
+      "name": "宋佳",
+      "aliases": [],
+      "gender": "女",
+      "baike": "https://baike.baidu.com/item/%E5%AE%8B%E4%BD%B3/7175785",
+      "avatar": {
+        "url": "./avatars/010be657245d5e85937b7521.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E5%AE%8B%E4%BD%B3/7175785",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/4610b912c8fcc3cec3fdc32ce019c188d43f87948a22?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "嘉宾",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "观众不代表"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
+        }
+      ]
+    },
+    {
       "id": "p-宋木子",
       "name": "宋木子",
       "aliases": [],
@@ -3549,7 +3900,8 @@
         "嘉宾",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -3677,6 +4029,18 @@
               "creditType": "个人署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "宋金豆子"
+          ],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -4490,7 +4854,8 @@
         "演员",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -4683,6 +5048,27 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小力士"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-4",
+              "creditType": "小队署名"
+            }
+          ]
         }
       ]
     },
@@ -4801,7 +5187,8 @@
         "演员",
         "一喜",
         "二喜",
-        "喜一"
+        "喜一",
+        "喜三"
       ],
       "participations": [
         {
@@ -4873,6 +5260,23 @@
             },
             {
               "workId": "xi1-1-18",
+              "creditType": "小队署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "娜就轻松一下"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
               "creditType": "小队署名"
             }
           ]
@@ -4978,7 +5382,8 @@
         "一喜",
         "嘉宾",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -5099,6 +5504,18 @@
               "creditType": "助演"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -5570,6 +5987,41 @@
             {
               "workId": "xi2-6-2",
               "creditType": "大团署名"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-张维威",
+      "name": "张维威",
+      "aliases": [],
+      "gender": "男",
+      "baike": "https://baike.baidu.com/item/%E5%BC%A0%E7%BB%B4%E5%A8%81/4650908",
+      "avatar": {
+        "url": "./avatars/d6a6cac9803a1bb7fabad604.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E5%BC%A0%E7%BB%B4%E5%A8%81/4650908",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/aec379310a55b319ebc4de273afd9526cffc1e17b91f?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "矮油不错"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-7",
+              "creditType": "助演"
             }
           ]
         }
@@ -6316,7 +6768,8 @@
       "tags": [
         "演员",
         "二喜",
-        "喜一"
+        "喜一",
+        "喜三"
       ],
       "participations": [
         {
@@ -6383,6 +6836,23 @@
             {
               "workId": "xi1-6-2",
               "creditType": "助演"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "娜就轻松一下"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -6520,7 +6990,9 @@
         "演员",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -6660,6 +7132,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -6746,6 +7230,38 @@
       ]
     },
     {
+      "id": "p-李嘉琦",
+      "name": "李嘉琦",
+      "aliases": [
+        "辣目洋子"
+      ],
+      "gender": "女",
+      "baike": "https://baike.baidu.com/item/%E6%9D%8E%E5%98%89%E7%90%A6/61943281",
+      "avatar": {
+        "url": "./avatars/cf002c7dfec98933debc4ece.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E6%9D%8E%E5%98%89%E7%90%A6/61943281",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/21a4462309f790529822b37b6fabc0ca7bcb0a467f67?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "俏嘉伦"
+          ],
+          "groups": [],
+          "works": []
+        }
+      ]
+    },
+    {
       "id": "p-李嘉诚",
       "name": "李嘉诚",
       "aliases": [],
@@ -6758,7 +7274,9 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -6831,6 +7349,53 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "p-李川",
+      "name": "李川",
+      "aliases": [],
+      "gender": "男",
+      "baike": "https://baike.baidu.com/item/%E6%9D%8E%E5%B7%9D/15905710",
+      "avatar": {
+        "url": "./avatars/905d997d3d391e82721769bb.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E6%9D%8E%E5%B7%9D/15905710",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a2963acdae29725bc315c607cb1?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "矮油不错"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -6848,7 +7413,8 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -6905,6 +7471,27 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小放光明"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-3",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -6922,7 +7509,8 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -6977,6 +7565,27 @@
             {
               "workId": "xi2-6-1",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "晔乎不老王"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-3",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-5",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -7067,7 +7676,8 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -7146,6 +7756,58 @@
             {
               "workId": "xi2-6-2",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "李的李的"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-10",
+              "creditType": "小队署名"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-李殿尊",
+      "name": "李殿尊",
+      "aliases": [],
+      "gender": "男",
+      "baike": "https://baike.baidu.com/item/%E6%9D%8E%E6%AE%BF%E5%B0%8A/24199737",
+      "avatar": {
+        "url": "./avatars/7cfaa0b5b5bd3bd0802cebd8.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E6%9D%8E%E6%AE%BF%E5%B0%8A/24199737",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/5882b2b7d0a20cf431ad7428ef5b5c36acaf2fdd33b3?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "李的李的"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-10",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -7427,7 +8089,8 @@
         "一喜",
         "二喜",
         "喜二",
-        "脱口秀演员"
+        "脱口秀演员",
+        "喜三"
       ],
       "participations": [
         {
@@ -7465,6 +8128,18 @@
           "teams": [],
           "groups": [],
           "works": []
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "观众不代表"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -7483,7 +8158,9 @@
         "演员",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -7664,6 +8341,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -7739,7 +8428,8 @@
         "演员",
         "一喜",
         "喜二",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -7864,6 +8554,27 @@
             {
               "workId": "xi2-6-2",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "李真豆"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-3",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-9",
+              "creditType": "助演"
             }
           ]
         }
@@ -8088,7 +8799,8 @@
         "演员",
         "一喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -8286,6 +8998,23 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小放光明"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -8304,7 +9033,9 @@
         "演员",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -8469,6 +9200,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -8858,7 +9601,8 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -8911,6 +9655,18 @@
               "creditType": "助演"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "泰是喆个了"
+          ],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -9209,6 +9965,36 @@
       ]
     },
     {
+      "id": "p-王安宇",
+      "name": "王安宇",
+      "aliases": [],
+      "gender": "男",
+      "baike": "https://baike.baidu.com/item/%E7%8E%8B%E5%AE%89%E5%AE%87/23640606",
+      "avatar": {
+        "url": "./avatars/8deac0c964d18af6f7947bf4.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E7%8E%8B%E5%AE%89%E5%AE%87/23640606",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/023b5bb5c9ea15ce36d3b6a86a562df33a87e9501441?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "嘉宾",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "观众不代表"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
+        }
+      ]
+    },
+    {
       "id": "p-王广",
       "name": "王广",
       "aliases": [],
@@ -9222,7 +10008,8 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -9356,6 +10143,31 @@
             {
               "workId": "xi2-6-3",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "王王队"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-2",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-6",
+              "creditType": "助演"
             }
           ]
         }
@@ -9645,7 +10457,8 @@
         "演员",
         "喜一",
         "喜二",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -9773,6 +10586,31 @@
             {
               "workId": "xi2-6-3",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "王王队"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-8",
+              "creditType": "助演"
             }
           ]
         }
@@ -9905,7 +10743,8 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -9964,6 +10803,27 @@
             {
               "workId": "xi2-6-1",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "晔乎不老王"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-3",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-5",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -10197,7 +11057,8 @@
       "tags": [
         "演员",
         "二喜",
-        "喜一"
+        "喜一",
+        "喜三"
       ],
       "participations": [
         {
@@ -10319,6 +11180,31 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "闪不宁"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-7",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-8",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-10",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -10399,11 +11285,24 @@
       },
       "tags": [
         "嘉宾",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
           "seasonId": "xi2",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "观众不代表"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
+        },
+        {
+          "seasonId": "xi3",
           "roles": [
             "嘉宾"
           ],
@@ -10430,7 +11329,8 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -10566,6 +11466,27 @@
             {
               "workId": "xi2-6-4",
               "creditType": "助演"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "二踢脚"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-6",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -11340,7 +12261,8 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -11387,6 +12309,27 @@
               "creditType": "助演"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "二踢脚"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-6",
+              "creditType": "小队署名"
+            }
+          ]
         }
       ]
     },
@@ -11408,7 +12351,8 @@
         "二喜",
         "嘉宾",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -11493,6 +12437,35 @@
             {
               "workId": "xi2-3-9",
               "creditType": "个人署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "摇出小心心"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-5",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-7",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-9",
+              "creditType": "助演"
             }
           ]
         }
@@ -11585,7 +12558,8 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -11624,6 +12598,27 @@
               "creditType": "助演"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "这周放谢泳一马"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-9",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-10",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -11640,7 +12635,8 @@
       },
       "tags": [
         "演员",
-        "二喜"
+        "二喜",
+        "喜三"
       ],
       "participations": [
         {
@@ -11681,6 +12677,23 @@
             {
               "workId": "erxi-5-5",
               "creditType": "小队署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "心想思成"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
+              "creditType": "助演"
             }
           ]
         }
@@ -11790,7 +12803,8 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -11926,6 +12940,31 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小帅宝"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-2",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-7",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -11986,7 +13025,8 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -12102,6 +13142,27 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "一把郝龚箭"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-9",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -12157,7 +13218,8 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -12206,6 +13268,18 @@
               "creditType": "小队署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "泰是喆个了"
+          ],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -12586,7 +13660,9 @@
         "演员",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -12755,6 +13831,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -12929,7 +14017,8 @@
         "二喜",
         "喜一",
         "嘉宾",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -13129,6 +14218,23 @@
             {
               "workId": "xi2-3-11",
               "creditType": "个人署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "俏嘉伦"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-5",
+              "creditType": "助演"
             }
           ]
         }
@@ -13461,7 +14567,8 @@
         "演员",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -13663,6 +14770,23 @@
             {
               "workId": "xi2-6-1",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小力士"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-4",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -13948,7 +15072,8 @@
         "一喜",
         "二喜",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -13994,6 +15119,18 @@
           ],
           "roleDetails": [
             "主持人 / 观众不代表"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "观众不代表"
           ],
           "teams": [],
           "groups": [],
@@ -14366,7 +15503,8 @@
       },
       "tags": [
         "演员",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -14427,6 +15565,27 @@
               "creditType": "助演"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "小帅宝"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-2",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-4",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -14444,7 +15603,9 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -14584,6 +15745,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -14601,7 +15774,9 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "嘉宾",
+        "喜三"
       ],
       "participations": [
         {
@@ -14749,6 +15924,18 @@
               "creditType": "大团署名"
             }
           ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "嘉宾"
+          ],
+          "roleDetails": [
+            "后援团"
+          ],
+          "teams": [],
+          "groups": [],
+          "works": []
         }
       ]
     },
@@ -14767,7 +15954,8 @@
         "演员",
         "喜一",
         "喜二",
-        "喜剧大会"
+        "喜剧大会",
+        "喜三"
       ],
       "participations": [
         {
@@ -14834,6 +16022,23 @@
             },
             {
               "workId": "xi2-6-4",
+              "creditType": "助演"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "高颖刘洋2"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-11",
               "creditType": "助演"
             }
           ]
@@ -15052,6 +16257,53 @@
       ]
     },
     {
+      "id": "p-黄金豆",
+      "name": "黄金豆",
+      "aliases": [],
+      "gender": "男",
+      "baike": "https://baike.baidu.com/item/%E9%BB%84%E9%87%91%E8%B1%86/20117630",
+      "avatar": {
+        "url": "./avatars/9a30afd2550db83dcd19e1ed.jpg",
+        "sourceUrl": "https://baike.baidu.com/item/%E9%BB%84%E9%87%91%E8%B1%86/20117630",
+        "originalUrl": "https://bkimg.cdn.bcebos.com/pic/d31b0ef41bd5ad6eddc492bb7b9d2edbb6fd52669611?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+      },
+      "tags": [
+        "演员",
+        "喜三"
+      ],
+      "participations": [
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "宋金豆子"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-7",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-8",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-10",
+              "creditType": "助演"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "p-黄龄",
       "name": "黄龄",
       "aliases": [],
@@ -15100,7 +16352,8 @@
       "tags": [
         "演员",
         "喜一",
-        "喜二"
+        "喜二",
+        "喜三"
       ],
       "participations": [
         {
@@ -15226,6 +16479,31 @@
             {
               "workId": "xi2-6-4",
               "creditType": "大团署名"
+            }
+          ]
+        },
+        {
+          "seasonId": "xi3",
+          "roles": [
+            "演员"
+          ],
+          "roleDetails": [],
+          "teams": [
+            "一把郝龚箭"
+          ],
+          "groups": [],
+          "works": [
+            {
+              "workId": "xi3-1-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-9",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-11",
+              "creditType": "助演"
             }
           ]
         }
@@ -18108,6 +19386,116 @@
       "sourceCredit": "王森、胡之译",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
       "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+    },
+    {
+      "id": "xi3-1-1",
+      "seasonId": "xi3",
+      "title": "春游",
+      "episode": "2026/12/11第一期上",
+      "sourceCredit": "王王队",
+      "sourceTable": 1,
+      "sourceRow": 1,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-2",
+      "seasonId": "xi3",
+      "title": "铜首无欺",
+      "episode": "2026/12/11第一期上",
+      "sourceCredit": "小帅宝",
+      "sourceTable": 1,
+      "sourceRow": 2,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-3",
+      "seasonId": "xi3",
+      "title": "鼓舞士气",
+      "episode": "2026/12/11第一期上",
+      "sourceCredit": "李真豆",
+      "sourceTable": 1,
+      "sourceRow": 3,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-4",
+      "seasonId": "xi3",
+      "title": "人生交换处",
+      "episode": "2026/12/11第一期上",
+      "sourceCredit": "小力士",
+      "sourceTable": 1,
+      "sourceRow": 4,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-5",
+      "seasonId": "xi3",
+      "title": "锄妖记",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "晔乎不老王",
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062",
+      "sourceTable": 1,
+      "sourceRow": 5
+    },
+    {
+      "id": "xi3-1-6",
+      "seasonId": "xi3",
+      "title": "黑枪",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "二踢脚",
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062",
+      "sourceTable": 1,
+      "sourceRow": 6
+    },
+    {
+      "id": "xi3-1-7",
+      "seasonId": "xi3",
+      "title": "老大好",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "摇出小心心",
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062",
+      "sourceTable": 1,
+      "sourceRow": 7
+    },
+    {
+      "id": "xi3-1-8",
+      "seasonId": "xi3",
+      "title": "海边的信",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "闪不宁",
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062",
+      "sourceTable": 1,
+      "sourceRow": 8
+    },
+    {
+      "id": "xi3-1-9",
+      "seasonId": "xi3",
+      "title": "助理来了",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "美美姜姜",
+      "sourceTable": 1,
+      "sourceRow": 9,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-10",
+      "seasonId": "xi3",
+      "title": "新家，有儿女",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "李的李的",
+      "sourceTable": 1,
+      "sourceRow": 10,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-11",
+      "seasonId": "xi3",
+      "title": "35岁的我",
+      "episode": "2026/12/12第一期下",
+      "sourceCredit": "娜就轻松一下",
+      "sourceTable": 1,
+      "sourceRow": 11,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
     }
   ],
   "unresolvedCredits": []

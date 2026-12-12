@@ -21,9 +21,9 @@ test("initial state shows everyone, with no season restriction in any mode", () 
     assert.equal(run({ mode }).length, data.people.length);
 });
 
-test("all 16 season subsets obey intersection and union semantics", () => {
+test("all season subsets obey intersection and union semantics", () => {
   const ids = data.seasons.map((s) => s.id);
-  for (let mask = 1; mask < 16; mask++) {
+  for (let mask = 1; mask < 1 << ids.length; mask++) {
     const seasons = ids.filter((_, i) => mask & (1 << i));
     const sets = seasons.map((id) => new Set(names(run({ seasons: [id] }))));
     const expectedAll = names(data.people).filter((n) =>
@@ -34,6 +34,46 @@ test("all 16 season subsets obey intersection and union semantics", () => {
     );
     assert.deepEqual(names(run({ seasons, mode: "all" })), expectedAll);
     assert.deepEqual(names(run({ seasons, mode: "any" })), expectedAny);
+  }
+});
+
+test("xi3 includes all teams, guest categories and explicit supporting credits", () => {
+  const actors = run({ seasons: ["xi3"], role: "演员" });
+  const guests = run({ seasons: ["xi3"], role: "嘉宾" });
+  const participation = (p) => p.participations.find((a) => a.seasonId === "xi3");
+  assert.equal(actors.length, 41);
+  assert.equal(new Set(actors.flatMap((p) => participation(p).teams)).size, 20);
+  assert.equal(guests.length, 17);
+  assert.equal(guests.filter((p) => participation(p).roleDetails.includes("观众不代表")).length, 5);
+  assert.equal(guests.filter((p) => participation(p).roleDetails.includes("后援团")).length, 12);
+  assert.ok(names(actors).includes("张娜娜"));
+  assert.ok(names(actors).includes("泰维"));
+  assert.ok(!data.people.some((p) => ["娜娜", "张泰维"].includes(p.name)));
+  const expected = {
+    春游: ["王男", "王广", "土豆", "孔令美", "蛋蛋", "郝旭涛", "龚英杰", "张呈", "黄金豆"],
+    铜首无欺: ["高海宝", "邓帅", "姜理潇", "王广"],
+    鼓舞士气: ["土豆", "李飞", "王继续", "李昕季晔", "李明磊"],
+    人生交换处: ["张呈", "雷淞然", "杨雨光", "李明磊", "高海宝", "刘思维", "邓帅", "胡博", "姜理潇"],
+    锄妖记: ["王继续", "李昕季晔", "詹鑫", "闫佩伦"],
+    黑枪: ["胡博", "蛋蛋", "王广", "王男", "詹鑫"],
+    老大好: ["詹鑫", "姚尧", "邓帅", "张维威", "罗圣灯", "黄金豆"],
+    海边的信: ["周铁男", "罗圣灯", "王男", "黄金豆"],
+    助理来了: ["孔令美", "姜牟远健", "谢泳", "詹鑫", "土豆", "李飞", "郝旭涛", "龚英杰"],
+    "35岁的我": ["张娜娜", "曹雪松", "刘洋", "高颖", "龚英杰", "谢泽成", "李川", "周放"],
+    "新家，有儿女": ["李梓溪", "李殿尊", "周铁男", "姜理潇", "罗圣灯", "谢泳", "黄金豆", "姜牟远健"],
+  };
+  const works = data.works.filter((w) => w.seasonId === "xi3");
+  assert.equal(works.length, 11);
+  for (const work of works) {
+    const cast = actors.filter((p) => participation(p).works.some((w) => w.workId === work.id));
+    assert.deepEqual(names(cast).sort(), expected[work.title].sort());
+    for (const p of cast) {
+      const credit = participation(p).works.find((w) => w.workId === work.id);
+      assert.equal(credit.creditType, participation(p).teams.includes(work.sourceCredit) ? "小队署名" : "助演");
+    }
+    assert.equal(work.id, `xi3-1-${work.sourceRow}`);
+    assert.equal(work.sourceTable, 1);
+    assert.deepEqual(Object.keys(work).sort(), ["id", "seasonId", "title", "episode", "sourceCredit", "sourceTable", "sourceRow", "sourceUrl"].sort());
   }
 });
 
@@ -121,20 +161,22 @@ test("source coverage includes all performance-table rows and supplemented openi
     erxi: [2, 3, 3, 4, 2],
     xi1: [2, 2, 2, 2, 2, 3],
     xi2: [2, 4, 4, 3, 2, 2],
+    xi3: [2],
   };
   for (const s of sources) {
     for (const [i, col] of columns[s.seasonId].entries()) {
-      const sourceRows = s.tables.find((t) => t.index === i + 1).rows;
+      const tableIndex = i + 1;
+      const sourceRows = s.tables.find((t) => t.index === tableIndex).rows;
       for (const [rowIndex, row] of sourceRows.entries()) {
         if (/^《.+》$/.test(row[col]))
           assert.ok(
             data.works.some(
               (w) =>
                 w.seasonId === s.seasonId &&
-                w.sourceTable === i + 1 &&
+                w.sourceTable === tableIndex &&
                 w.sourceRow === rowIndex,
             ),
-            `${s.seasonId} table ${i + 1} row ${rowIndex}`,
+            `${s.seasonId} table ${tableIndex} row ${rowIndex}`,
           );
       }
     }
@@ -151,7 +193,7 @@ test("source coverage includes all performance-table rows and supplemented openi
     ),
   );
   assert.ok(
-    data.people.find((p) => p.name === "张娜娜").participations.length === 3,
+    data.people.find((p) => p.name === "张娜娜").participations.length === 4,
   );
   for (const seasonId of ["erxi", "xi2"])
     assert.ok(

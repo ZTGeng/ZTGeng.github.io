@@ -7,7 +7,7 @@ import {
 } from "./filters.mjs";
 
 const { useState, useEffect, useMemo, useRef } = React;
-const seasonColors = ["coral", "gold", "green", "blue"];
+const seasonColors = ["coral", "gold", "green", "blue", "purple"];
 const modes = [
   ["single", "单季"],
   ["all", "同时参加 · 交集"],
@@ -278,7 +278,7 @@ function App() {
   useEffect(() => {
     const controller = new AbortController();
     setError("");
-    fetch("./data.json", { signal: controller.signal })
+    fetch("./data.json?v=20261211-xi3", { signal: controller.signal })
       .then((response) => {
         if (!response.ok) throw new Error(`数据请求失败（${response.status}）`);
         return response.json();
@@ -439,10 +439,6 @@ function App() {
                       <small>{s.year}</small>
                     </Chip>
                   ))}
-                  <Chip active={false} disabled className="season-chip upcoming-season">
-                    <span>喜三</span>
-                    喜人奇妙夜3（未播出）
-                  </Chip>
                 </div>
               </div>
             </fieldset>

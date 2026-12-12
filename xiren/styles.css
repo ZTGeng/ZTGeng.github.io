@@ -377,6 +377,10 @@ h1 {
   --tone: #5b7f8e;
   --tint: #e0eced;
 }
+.purple {
+  --tone: #80618e;
+  --tint: #eee5f2;
+}
 .season-chip > span,
 .season-dots > span,
 .season-label {
@@ -391,14 +395,6 @@ h1 {
 .season-chip small {
   font-size: 9px;
   opacity: 0.65;
-}
-.upcoming-season:disabled {
-  --tone: #7c8076;
-  --tint: #eceee7;
-  color: #7c8076;
-  background: #f2f3ee;
-  border-color: #e6e9df;
-  cursor: not-allowed;
 }
 .filter-split {
   display: flex;

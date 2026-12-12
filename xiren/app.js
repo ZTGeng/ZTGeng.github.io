@@ -44,7 +44,7 @@
 
   // xiren/app.jsx
   var { useState, useEffect, useMemo, useRef } = React;
-  var seasonColors = ["coral", "gold", "green", "blue"];
+  var seasonColors = ["coral", "gold", "green", "blue", "purple"];
   var modes = [
     ["single", "\u5355\u5B63"],
     ["all", "\u540C\u65F6\u53C2\u52A0 \xB7 \u4EA4\u96C6"],
@@ -212,7 +212,7 @@
     useEffect(() => {
       const controller = new AbortController();
       setError("");
-      fetch("./data.json", { signal: controller.signal }).then((response) => {
+      fetch("./data.json?v=20261211-xi3", { signal: controller.signal }).then((response) => {
         if (!response.ok) throw new Error(`\u6570\u636E\u8BF7\u6C42\u5931\u8D25\uFF08${response.status}\uFF09`);
         return response.json();
       }).then((value) => {
@@ -292,8 +292,7 @@
         /* @__PURE__ */ React.createElement("span", null, s.tag),
         s.name,
         /* @__PURE__ */ React.createElement("small", null, s.year)
-      )),
-      /* @__PURE__ */ React.createElement(Chip, { active: false, disabled: true, className: "season-chip upcoming-season" }, /* @__PURE__ */ React.createElement("span", null, "\u559C\u4E09"), "\u559C\u4EBA\u5947\u5999\u591C3\uFF08\u672A\u64AD\u51FA\uFF09")
+      ))
     ))), /* @__PURE__ */ React.createElement("div", { className: "filter-split" }, /* @__PURE__ */ React.createElement("div", { className: "filter-row" }, /* @__PURE__ */ React.createElement("span", { className: "filter-label", id: "role-label" }, "\u4EBA\u7269\u8EAB\u4EFD"), /* @__PURE__ */ React.createElement(
       "div",
       {
