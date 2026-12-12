@@ -3308,11 +3308,7 @@
       "aliases": [],
       "gender": "男",
       "baike": "https://baike.baidu.com/item/%E5%A7%9C%E7%90%86%E6%BD%87/70007632",
-      "avatar": {
-        "url": "./avatars/ba2e5337c7b3a5ff02d28aff.png",
-        "sourceUrl": "https://baike.baidu.com/item/%E5%A7%9C%E7%90%86%E6%BD%87/70007632",
-        "originalUrl": "https://bkssl.bdimg.com/cms/static/baike.png"
-      },
+      "avatar": null,
       "tags": [
         "演员",
         "喜三"
