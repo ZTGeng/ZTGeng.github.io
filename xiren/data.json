@@ -1097,7 +1097,7 @@
       "tags": [
         "演员",
         "喜一",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -2704,7 +2704,7 @@
         "嘉宾",
         "一喜",
         "脱口秀演员",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -3015,7 +3015,7 @@
         "嘉宾",
         "二喜",
         "喜二",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -3171,6 +3171,7 @@
       },
       "tags": [
         "演员",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -3308,7 +3309,11 @@
       "aliases": [],
       "gender": "男",
       "baike": "https://baike.baidu.com/item/%E5%A7%9C%E7%90%86%E6%BD%87/70007632",
-      "avatar": null,
+      "avatar": {
+        "url": "./avatars/7f40ad522e7fee10c81027a5.jpg",
+        "sourceUrl": "https://wx1.sinaimg.cn/middle/005Yh7Tkly1ijw9jc32t4j32bc3h0u10.jpg",
+        "originalUrl": "https://wx1.sinaimg.cn/middle/005Yh7Tkly1ijw9jc32t4j32bc3h0u10.jpg"
+      },
       "tags": [
         "演员",
         "喜三"
@@ -4591,7 +4596,7 @@
       "tags": [
         "演员",
         "一喜",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -6001,6 +6006,7 @@
       },
       "tags": [
         "演员",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -6240,7 +6246,7 @@
       "tags": [
         "嘉宾",
         "喜一",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -7373,6 +7379,7 @@
       },
       "tags": [
         "演员",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -7409,7 +7416,7 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -7505,7 +7512,7 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -8424,7 +8431,7 @@
         "演员",
         "一喜",
         "喜二",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -9228,7 +9235,7 @@
         "演员",
         "一喜",
         "喜二",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -10453,7 +10460,7 @@
         "演员",
         "喜一",
         "喜二",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -10739,7 +10746,7 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
@@ -12519,7 +12526,7 @@
       "tags": [
         "嘉宾",
         "二喜",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -13332,7 +13339,7 @@
       "tags": [
         "演员",
         "一喜",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -13443,7 +13450,7 @@
         "演员",
         "喜一",
         "喜二",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -13974,7 +13981,7 @@
       "tags": [
         "嘉宾",
         "二喜",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -14468,7 +14475,7 @@
       "tags": [
         "演员",
         "喜二",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -14955,7 +14962,7 @@
       "tags": [
         "演员",
         "一喜",
-        "喜剧大会"
+        "HaHaMaker"
       ],
       "participations": [
         {
@@ -15950,7 +15957,7 @@
         "演员",
         "喜一",
         "喜二",
-        "喜剧大会",
+        "HaHaMaker",
         "喜三"
       ],
       "participations": [
