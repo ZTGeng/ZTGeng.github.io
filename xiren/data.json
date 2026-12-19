@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-19",
   "notes": [
     "以五季百度百科的节目表和嘉宾表为主，补充一喜、二喜各25组初舞台名单；百科并非完整片尾演职员表，未列出的助演和部分作品仍可能缺失。",
     "作品标注个人署名、小队署名或大团署名；团体署名按该季正式成员关联，不代表百科逐人确认出场。",
@@ -870,6 +870,10 @@
             {
               "workId": "xi3-1-4",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -1154,6 +1158,10 @@
             {
               "workId": "xi3-1-11",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -2361,6 +2369,10 @@
             {
               "workId": "xi3-1-11",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-13",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -2684,6 +2696,10 @@
             {
               "workId": "xi3-1-10",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "助演"
             }
           ]
         }
@@ -2995,6 +3011,10 @@
             {
               "workId": "xi3-1-9",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-13",
+              "creditType": "助演"
             }
           ]
         }
@@ -3189,6 +3209,14 @@
             {
               "workId": "xi3-1-7",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-12",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "助演"
             }
           ]
         }
@@ -3297,6 +3325,10 @@
             },
             {
               "workId": "xi3-1-10",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-13",
               "creditType": "助演"
             }
           ]
@@ -4041,7 +4073,20 @@
             "宋金豆子"
           ],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-1-12",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-19",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -5068,6 +5113,14 @@
             {
               "workId": "xi3-1-4",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-14",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "助演"
             }
           ]
         }
@@ -6023,6 +6076,18 @@
           "works": [
             {
               "workId": "xi3-1-7",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-14",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-20",
               "creditType": "助演"
             }
           ]
@@ -7259,7 +7324,24 @@
             "俏嘉伦"
           ],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-1-14",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -7397,6 +7479,18 @@
             {
               "workId": "xi3-1-11",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-13",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-14",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "助演"
             }
           ]
         }
@@ -7493,6 +7587,10 @@
             {
               "workId": "xi3-1-4",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -7589,6 +7687,18 @@
             {
               "workId": "xi3-1-5",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "助演"
             }
           ]
         }
@@ -7776,6 +7886,10 @@
             {
               "workId": "xi3-1-10",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-13",
+              "creditType": "助演"
             }
           ]
         }
@@ -7811,6 +7925,14 @@
             {
               "workId": "xi3-1-10",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "助演"
             }
           ]
         }
@@ -8578,6 +8700,10 @@
             {
               "workId": "xi3-1-9",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "助演"
             }
           ]
         }
@@ -9016,6 +9142,10 @@
             {
               "workId": "xi3-1-4",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -9669,7 +9799,12 @@
             "泰是喆个了"
           ],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-1-19",
+              "creditType": "小队署名"
+            }
+          ]
         }
       ]
     },
@@ -10171,6 +10306,10 @@
             {
               "workId": "xi3-1-6",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-16",
+              "creditType": "助演"
             }
           ]
         }
@@ -10614,6 +10753,10 @@
             {
               "workId": "xi3-1-8",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-14",
+              "creditType": "助演"
             }
           ]
         }
@@ -10827,6 +10970,14 @@
             {
               "workId": "xi3-1-5",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-14",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "助演"
             }
           ]
         }
@@ -11206,6 +11357,14 @@
             {
               "workId": "xi3-1-10",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-12",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
             }
           ]
         }
@@ -11490,6 +11649,18 @@
             {
               "workId": "xi3-1-6",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-12",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-16",
+              "creditType": "助演"
             }
           ]
         }
@@ -12331,6 +12502,18 @@
             {
               "workId": "xi3-1-6",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-12",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-13",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "助演"
             }
           ]
         }
@@ -12620,6 +12803,14 @@
             {
               "workId": "xi3-1-10",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-13",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
             }
           ]
         }
@@ -12697,6 +12888,14 @@
             {
               "workId": "xi3-1-11",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-12",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -13164,6 +13363,14 @@
             {
               "workId": "xi3-1-9",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-16",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
             }
           ]
         }
@@ -13282,7 +13489,12 @@
             "泰是喆个了"
           ],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-1-19",
+              "creditType": "小队署名"
+            }
+          ]
         }
       ]
     },
@@ -14238,6 +14450,18 @@
             {
               "workId": "xi3-1-5",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-14",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-15",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-18",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -14790,6 +15014,10 @@
             {
               "workId": "xi3-1-4",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-1-17",
+              "creditType": "助演"
             }
           ]
         }
@@ -15587,6 +15815,10 @@
             {
               "workId": "xi3-1-4",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-19",
+              "creditType": "助演"
             }
           ]
         }
@@ -16043,6 +16275,10 @@
             {
               "workId": "xi3-1-11",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-20",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -16301,6 +16537,10 @@
             {
               "workId": "xi3-1-10",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-12",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -16507,6 +16747,10 @@
             {
               "workId": "xi3-1-11",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-1-16",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -19498,6 +19742,96 @@
       "sourceCredit": "娜就轻松一下",
       "sourceTable": 1,
       "sourceRow": 11,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-12",
+      "seasonId": "xi3",
+      "title": "战斗吧！喵喵兽",
+      "episode": "2026/12/18第二期上",
+      "sourceCredit": "宋金豆子",
+      "sourceTable": 1,
+      "sourceRow": 12,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-13",
+      "seasonId": "xi3",
+      "title": "星际意外",
+      "episode": "2026/12/18第二期上",
+      "sourceCredit": "这周放谢泳一马",
+      "sourceTable": 1,
+      "sourceRow": 13,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-14",
+      "seasonId": "xi3",
+      "title": "白云苍",
+      "episode": "2026/12/18第二期上",
+      "sourceCredit": "矮油不错",
+      "sourceTable": 1,
+      "sourceRow": 14,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-15",
+      "seasonId": "xi3",
+      "title": "蒸汽，再争气！",
+      "episode": "2026/12/18第二期上",
+      "sourceCredit": "小放光明",
+      "sourceTable": 1,
+      "sourceRow": 15,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-16",
+      "seasonId": "xi3",
+      "title": "越冤狱大师",
+      "episode": "2026/12/19第二期下",
+      "sourceCredit": "一把郝龚箭",
+      "sourceTable": 1,
+      "sourceRow": 16,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-17",
+      "seasonId": "xi3",
+      "title": "伪装着",
+      "episode": "2026/12/19第二期下",
+      "sourceCredit": "心想思成",
+      "sourceTable": 1,
+      "sourceRow": 17,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-18",
+      "seasonId": "xi3",
+      "title": "柏林之家",
+      "episode": "2026/12/19第二期下",
+      "sourceCredit": "俏嘉伦",
+      "sourceTable": 1,
+      "sourceRow": 18,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-19",
+      "seasonId": "xi3",
+      "title": "成角儿",
+      "episode": "2026/12/19第二期下",
+      "sourceCredit": "泰是喆个了",
+      "sourceTable": 1,
+      "sourceRow": 19,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-1-20",
+      "seasonId": "xi3",
+      "title": "再见前任",
+      "episode": "2026/12/19第二期下",
+      "sourceCredit": "高颖刘洋2",
+      "sourceTable": 1,
+      "sourceRow": 20,
       "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
     }
   ],
