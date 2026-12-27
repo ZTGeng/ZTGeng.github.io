@@ -71,7 +71,7 @@ test("xi3 includes all teams, guest categories and explicit supporting credits",
     成角儿: ["泰维", "郭喆", "宋木子", "高海宝"],
     再见前任: ["高颖", "刘洋", "李飞", "李川", "张维威", "姚尧", "李昕季晔", "李嘉琦"],
   };
-  const works = data.works.filter((w) => w.seasonId === "xi3");
+  const works = data.works.filter((w) => w.seasonId === "xi3" && w.sourceTable === 1);
   assert.equal(works.length, 20);
   for (const work of works) {
     const cast = actors.filter((p) => participation(p).works.some((w) => w.workId === work.id));
@@ -82,6 +82,33 @@ test("xi3 includes all teams, guest categories and explicit supporting credits",
     }
     assert.equal(work.id, `xi3-1-${work.sourceRow}`);
     assert.equal(work.sourceTable, 1);
+    assert.deepEqual(Object.keys(work).sort(), ["id", "seasonId", "title", "episode", "sourceCredit", "sourceTable", "sourceRow", "sourceUrl"].sort());
+  }
+});
+
+test("xi3 stage two credits include only the leading team and named supporting performers", () => {
+  const expected = [
+    ["爱神丘比特", "小力士", ["张呈", "雷淞然"], ["朱美吉", "刘思维", "松天硕", "李昕季晔", "王继续"]],
+    ["御电行", "矮油不错", ["张维威", "李川"], ["孔令美", "李殿尊", "曹雪松", "李飞", "李逗逗"]],
+    ["土豆学习法", "李真豆", ["土豆", "李飞"], ["罗圣灯", "周铁男", "闫佩伦", "詹鑫", "李梓溪"]],
+    ["日心说", "小帅宝", ["高海宝", "邓帅", "姜理潇"], ["王广", "酷酷的滕", "王男", "曹雪松", "李殿尊"]],
+    ["宝藏", "王王队", ["王男", "王广"], ["高超", "高越", "邓帅", "高海宝", "姜理潇"]],
+    ["情深深，那蒙蒙", "俏嘉伦", ["闫佩伦", "李嘉琦"], ["周放", "李川", "杨雨光", "张维威", "孔令美", "李明磊", "曹雪松", "李殿尊"]],
+    ["贼想教会你", "小放光明", ["李明磊", "杨雨光"], ["闫佩伦", "李嘉琦", "曹雪松"]],
+    ["五亩良田", "心想思成", ["刘思维", "谢泽成"], ["雷淞然", "谢泳", "蛋蛋", "胡博", "松天硕", "郭喆"]],
+  ];
+  const works = data.works.filter((w) => w.seasonId === "xi3" && w.sourceTable === 2);
+  assert.equal(works.length, 8);
+  for (const [i, [title, team, leads, support]] of expected.entries()) {
+    const work = works.find((w) => w.id === `xi3-2-${i + 1}`);
+    assert.equal(work?.title, title);
+    assert.equal(work.sourceCredit, team);
+    assert.equal(work.sourceRow, i + 1);
+    for (const [type, expectedNames] of [["小队署名", leads], ["助演", support]]) {
+      const cast = data.people.filter((p) => p.participations.some((a) =>
+        a.seasonId === "xi3" && a.works.some((c) => c.workId === work.id && c.creditType === type)));
+      assert.deepEqual(names(cast).sort(), [...expectedNames].sort());
+    }
     assert.deepEqual(Object.keys(work).sort(), ["id", "seasonId", "title", "episode", "sourceCredit", "sourceTable", "sourceRow", "sourceUrl"].sort());
   }
 });
@@ -170,7 +197,7 @@ test("source coverage includes all performance-table rows and supplemented openi
     erxi: [2, 3, 3, 4, 2],
     xi1: [2, 2, 2, 2, 2, 3],
     xi2: [2, 4, 4, 3, 2, 2],
-    xi3: [2],
+    xi3: [2, 2],
   };
   for (const s of sources) {
     for (const [i, col] of columns[s.seasonId].entries()) {

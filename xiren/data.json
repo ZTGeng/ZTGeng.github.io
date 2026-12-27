@@ -874,6 +874,14 @@
             {
               "workId": "xi3-1-17",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-8",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -2373,6 +2381,10 @@
             {
               "workId": "xi3-1-13",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
             }
           ]
         }
@@ -2700,6 +2712,10 @@
             {
               "workId": "xi3-1-18",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-3",
+              "creditType": "助演"
             }
           ]
         }
@@ -3015,6 +3031,10 @@
             {
               "workId": "xi3-1-13",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-3",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -3373,6 +3393,14 @@
             {
               "workId": "xi3-1-10",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-5",
+              "creditType": "助演"
             }
           ]
         }
@@ -3484,6 +3512,14 @@
             {
               "workId": "xi3-1-9",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-2",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
             }
           ]
         }
@@ -5121,6 +5157,10 @@
             {
               "workId": "xi3-1-15",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-1",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -6089,6 +6129,14 @@
             {
               "workId": "xi3-1-20",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-2",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
             }
           ]
         }
@@ -6920,6 +6968,22 @@
             {
               "workId": "xi3-1-11",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-2",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-7",
+              "creditType": "助演"
             }
           ]
         }
@@ -7210,7 +7274,12 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-2-1",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -7339,6 +7408,14 @@
             },
             {
               "workId": "xi3-1-20",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-7",
               "creditType": "助演"
             }
           ]
@@ -7491,6 +7568,14 @@
             {
               "workId": "xi3-1-20",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-2",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
             }
           ]
         }
@@ -7590,6 +7675,14 @@
             },
             {
               "workId": "xi3-1-15",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-7",
               "creditType": "小队署名"
             }
           ]
@@ -7698,6 +7791,10 @@
             },
             {
               "workId": "xi3-1-20",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-1",
               "creditType": "助演"
             }
           ]
@@ -7890,6 +7987,10 @@
             {
               "workId": "xi3-1-13",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-3",
+              "creditType": "助演"
             }
           ]
         }
@@ -7932,6 +8033,18 @@
             },
             {
               "workId": "xi3-1-18",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-2",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-6",
               "creditType": "助演"
             }
           ]
@@ -8477,7 +8590,12 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-2-2",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -8704,6 +8822,14 @@
             {
               "workId": "xi3-1-20",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-2",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-3",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -9146,6 +9272,14 @@
             {
               "workId": "xi3-1-15",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-7",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -9344,7 +9478,16 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-2-1",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-8",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -10310,6 +10453,14 @@
             {
               "workId": "xi3-1-16",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-5",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -10757,6 +10908,14 @@
             {
               "workId": "xi3-1-14",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-5",
+              "creditType": "小队署名"
             }
           ]
         }
@@ -10977,6 +11136,10 @@
             },
             {
               "workId": "xi3-1-18",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-1",
               "creditType": "助演"
             }
           ]
@@ -11365,6 +11528,10 @@
             {
               "workId": "xi3-1-17",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-3",
+              "creditType": "助演"
             }
           ]
         }
@@ -11660,6 +11827,10 @@
             },
             {
               "workId": "xi3-1-16",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-8",
               "creditType": "助演"
             }
           ]
@@ -12514,6 +12685,10 @@
             {
               "workId": "xi3-1-15",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-8",
+              "creditType": "助演"
             }
           ]
         }
@@ -12651,6 +12826,10 @@
             },
             {
               "workId": "xi3-1-9",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-3",
               "creditType": "助演"
             }
           ]
@@ -12811,6 +12990,10 @@
             {
               "workId": "xi3-1-17",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-8",
+              "creditType": "助演"
             }
           ]
         }
@@ -12895,6 +13078,10 @@
             },
             {
               "workId": "xi3-1-17",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-8",
               "creditType": "小队署名"
             }
           ]
@@ -13164,6 +13351,14 @@
             },
             {
               "workId": "xi3-1-7",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-5",
               "creditType": "助演"
             }
           ]
@@ -13493,6 +13688,10 @@
             {
               "workId": "xi3-1-19",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-8",
+              "creditType": "助演"
             }
           ]
         }
@@ -14057,7 +14256,12 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-2-4",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -14462,6 +14666,18 @@
             {
               "workId": "xi3-1-18",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-3",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-6",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-7",
+              "creditType": "助演"
             }
           ]
         }
@@ -15017,6 +15233,14 @@
             },
             {
               "workId": "xi3-1-17",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-1",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-8",
               "creditType": "助演"
             }
           ]
@@ -15819,6 +16043,14 @@
             {
               "workId": "xi3-1-19",
               "creditType": "助演"
+            },
+            {
+              "workId": "xi3-2-4",
+              "creditType": "小队署名"
+            },
+            {
+              "workId": "xi3-2-5",
+              "creditType": "助演"
             }
           ]
         }
@@ -15991,7 +16223,12 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-2-5",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -16170,7 +16407,12 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "xi3-2-5",
+              "creditType": "助演"
+            }
+          ]
         }
       ]
     },
@@ -19832,6 +20074,86 @@
       "sourceCredit": "高颖刘洋2",
       "sourceTable": 1,
       "sourceRow": 20,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-1",
+      "seasonId": "xi3",
+      "title": "爱神丘比特",
+      "episode": "2026/12/25第三期上",
+      "sourceCredit": "小力士",
+      "sourceTable": 2,
+      "sourceRow": 1,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-2",
+      "seasonId": "xi3",
+      "title": "御电行",
+      "episode": "2026/12/25第三期上",
+      "sourceCredit": "矮油不错",
+      "sourceTable": 2,
+      "sourceRow": 2,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-3",
+      "seasonId": "xi3",
+      "title": "土豆学习法",
+      "episode": "2026/12/25第三期上",
+      "sourceCredit": "李真豆",
+      "sourceTable": 2,
+      "sourceRow": 3,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-4",
+      "seasonId": "xi3",
+      "title": "日心说",
+      "episode": "2026/12/25第三期上",
+      "sourceCredit": "小帅宝",
+      "sourceTable": 2,
+      "sourceRow": 4,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-5",
+      "seasonId": "xi3",
+      "title": "宝藏",
+      "episode": "2026/12/26第三期下",
+      "sourceCredit": "王王队",
+      "sourceTable": 2,
+      "sourceRow": 5,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-6",
+      "seasonId": "xi3",
+      "title": "情深深，那蒙蒙",
+      "episode": "2026/12/26第三期下",
+      "sourceCredit": "俏嘉伦",
+      "sourceTable": 2,
+      "sourceRow": 6,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-7",
+      "seasonId": "xi3",
+      "title": "贼想教会你",
+      "episode": "2026/12/26第三期下",
+      "sourceCredit": "小放光明",
+      "sourceTable": 2,
+      "sourceRow": 7,
+      "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
+    },
+    {
+      "id": "xi3-2-8",
+      "seasonId": "xi3",
+      "title": "五亩良田",
+      "episode": "2026/12/26第三期下",
+      "sourceCredit": "心想思成",
+      "sourceTable": 2,
+      "sourceRow": 8,
       "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%AD%A3/68559062"
     }
   ],
