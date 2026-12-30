@@ -7,6 +7,8 @@ import {
   changeMode,
   toggleSeason,
   getTags,
+  countWorks,
+  sortPeople,
 } from "../filters.mjs";
 
 const data = JSON.parse(
@@ -15,6 +17,37 @@ const data = JSON.parse(
 const run = (changes) =>
   filterPeople(data.people, { ...initialFilters, ...changes });
 const names = (people) => people.map((p) => p.name);
+
+test("work counts include supporting credits, deduplicate IDs and sort without mutating input", () => {
+  const sample = {
+    id: "sample", name: "甲",
+    participations: [
+      { seasonId: "one", works: [
+        { workId: "a", creditType: "个人署名" },
+        { workId: "b", creditType: "助演" },
+        { workId: "a", creditType: "小队署名" },
+      ] },
+      { seasonId: "two", works: [
+        { workId: "c", creditType: "大团署名" },
+        { workId: "a", creditType: "个人署名" },
+      ] },
+      { seasonId: "empty", works: [] },
+    ],
+  };
+  const empty = { id: "empty", name: "乙", participations: [] };
+  const tied = { ...sample, id: "tied", name: "丙" };
+  assert.equal(countWorks(sample), 3);
+  assert.equal(countWorks(sample, "one"), 2);
+  assert.equal(countWorks(sample, "two"), 2);
+  assert.equal(countWorks(sample, "empty"), 0);
+  assert.equal(countWorks(empty), 0);
+  const people = [empty, tied, sample];
+  const sorted = sortPeople(people, "works");
+  assert.deepEqual(sorted.slice(0, 2), [sample, tied].sort((a, b) => a.name.localeCompare(b.name, "zh-CN")));
+  assert.equal(sorted[2], empty);
+  assert.deepEqual(people, [empty, tied, sample]);
+  assert.deepEqual(sortPeople(people, "name"), [...people].sort((a, b) => a.name.localeCompare(b.name, "zh-CN")));
+});
 
 test("initial state shows everyone, with no season restriction in any mode", () => {
   for (const mode of ["single", "all", "any"])

@@ -69,3 +69,24 @@ export function filterPeople(people, filters) {
 export function getTags(people) {
   return [...new Set(people.flatMap((p) => p.tags))];
 }
+
+export function countWorks(person, seasonId) {
+  return new Set(
+    person.participations
+      .filter((part) => !seasonId || part.seasonId === seasonId)
+      .flatMap((part) => part.works.map((work) => work.workId)),
+  ).size;
+}
+
+export function sortPeople(people, mode) {
+  const counts = mode === "works"
+    ? new Map(people.map((person) => [person.id, countWorks(person)]))
+    : null;
+  return [...people].sort((a, b) =>
+    (mode === "works"
+      ? counts.get(b.id) - counts.get(a.id)
+      : mode === "seasons"
+        ? b.participations.length - a.participations.length
+        : 0) || a.name.localeCompare(b.name, "zh-CN"),
+  );
+}

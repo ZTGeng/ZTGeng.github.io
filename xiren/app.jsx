@@ -4,6 +4,8 @@ import {
   toggleSeason,
   filterPeople,
   getTags,
+  countWorks,
+  sortPeople,
 } from "./filters.mjs";
 
 const { useState, useEffect, useMemo, useRef } = React;
@@ -79,7 +81,8 @@ function Chip({ active, children, onClick, className = "", disabled = false }) {
 function Detail({ person, data, onClose }) {
   const ref = useRef(null);
   const closeRef = useRef(null);
-  const hasWorks = person.participations.some((part) => part.works.length > 0);
+  const workCount = countWorks(person);
+  const hasWorks = workCount > 0;
   const worksById = useMemo(
     () => new Map(data.works.map((w) => [w.id, w])),
     [data],
@@ -158,7 +161,10 @@ function Detail({ person, data, onClose }) {
         </div>
         <div className="works-heading">
           <h3>TA 的喜人足迹</h3>
-          <span>{person.participations.length} 季足迹</span>
+          <span>
+            {person.participations.length} 季足迹
+            {workCount > 0 && ` · 共 ${workCount} 个作品`}
+          </span>
         </div>
         {hasWorks && (
           <p className="credit-note">
@@ -167,6 +173,7 @@ function Detail({ person, data, onClose }) {
         )}
         {person.participations.map((part) => {
           const season = data.seasons.find((s) => s.id === part.seasonId);
+          const seasonWorkCount = countWorks(person, part.seasonId);
           return (
             <section className="season-works" key={part.seasonId}>
               <div className="season-heading">
@@ -182,6 +189,7 @@ function Detail({ person, data, onClose }) {
                     {part.roleDetails.length
                       ? part.roleDetails.join(" / ")
                       : part.roles.join(" / ")}
+                    {seasonWorkCount > 0 && ` · ${seasonWorkCount} 个作品`}
                   </small>
                 </div>
               </div>
@@ -299,12 +307,7 @@ function App() {
   }, [attempt]);
   const results = useMemo(() => {
     if (!data) return [];
-    return filterPeople(data.people, filters).sort(
-      (a, b) =>
-        (sort === "seasons"
-          ? b.participations.length - a.participations.length
-          : 0) || a.name.localeCompare(b.name, "zh-CN"),
-    );
+    return sortPeople(filterPeople(data.people, filters), sort);
   }, [data, filters, sort]);
   const tags = useMemo(() => (data ? getTags(data.people) : []), [data]);
   const update = (key, value) => setFilters((f) => ({ ...f, [key]: value }));
@@ -554,6 +557,7 @@ function App() {
                 >
                   <option value="name">姓名 A–Z</option>
                   <option value="seasons">参加季数优先</option>
+                  <option value="works">参演作品数优先</option>
                 </select>
               </label>
             </div>
@@ -577,7 +581,9 @@ function App() {
               </div>
             ) : results.length ? (
               <div className="people-grid">
-                {results.map((person) => (
+                {results.map((person) => {
+                  const workCount = countWorks(person);
+                  return (
                   <button
                     className="person-card"
                     key={person.id}
@@ -589,9 +595,16 @@ function App() {
                       <span className="card-arrow" aria-hidden="true">
                         ↗
                       </span>
-                      <span className="season-count">
-                        {person.participations.length} 季足迹
-                      </span>
+                      <div className="card-counts">
+                        <span className="season-count">
+                          {person.participations.length} 季足迹
+                        </span>
+                        {workCount > 0 && (
+                          <span className="work-count" title="已收录参演作品，含助演">
+                            {workCount} 个作品
+                          </span>
+                        )}
+                      </div>
                     </div>
                     <div className="card-info">
                       <h3>{person.name}</h3>
@@ -616,7 +629,8 @@ function App() {
                       </div>
                     </div>
                   </button>
-                ))}
+                  );
+                })}
               </div>
             ) : (
               <div className="empty">

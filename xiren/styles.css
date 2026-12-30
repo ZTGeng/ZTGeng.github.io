@@ -600,10 +600,17 @@ h1 {
   letter-spacing: 2px;
   opacity: 0.7;
 }
-.season-count {
+.card-counts {
   position: absolute;
   bottom: 8px;
   left: 8px;
+  right: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.season-count,
+.work-count {
   background: #fffffff0;
   color: #6f775f;
   border-radius: 4px;
@@ -865,6 +872,8 @@ footer {
 }
 .works-heading {
   display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   align-items: center;
   justify-content: space-between;
   border-top: 1px solid var(--line);
@@ -1252,10 +1261,15 @@ footer {
     font-size: 8px;
     padding: 2px 4px;
   }
-  .season-count {
-    font-size: 8px;
+  .card-counts {
     left: 5px;
+    right: 5px;
     bottom: 5px;
+    gap: 3px;
+  }
+  .season-count,
+  .work-count {
+    font-size: 8px;
     padding: 3px 4px;
   }
   .avatar-name {

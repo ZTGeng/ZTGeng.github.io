@@ -41,6 +41,17 @@
   function getTags(people) {
     return [...new Set(people.flatMap((p) => p.tags))];
   }
+  function countWorks(person, seasonId) {
+    return new Set(
+      person.participations.filter((part) => !seasonId || part.seasonId === seasonId).flatMap((part) => part.works.map((work) => work.workId))
+    ).size;
+  }
+  function sortPeople(people, mode) {
+    const counts = mode === "works" ? new Map(people.map((person) => [person.id, countWorks(person)])) : null;
+    return [...people].sort(
+      (a, b) => (mode === "works" ? counts.get(b.id) - counts.get(a.id) : mode === "seasons" ? b.participations.length - a.participations.length : 0) || a.name.localeCompare(b.name, "zh-CN")
+    );
+  }
 
   // xiren/app.jsx
   var { useState, useEffect, useMemo, useRef } = React;
@@ -92,7 +103,8 @@
   function Detail({ person, data, onClose }) {
     const ref = useRef(null);
     const closeRef = useRef(null);
-    const hasWorks = person.participations.some((part) => part.works.length > 0);
+    const workCount = countWorks(person);
+    const hasWorks = workCount > 0;
     const worksById = useMemo(
       () => new Map(data.works.map((w) => [w.id, w])),
       [data]
@@ -152,17 +164,18 @@
         "\xD7"
       )),
       /* @__PURE__ */ React.createElement("div", { className: "profile" }, /* @__PURE__ */ React.createElement(Avatar, { person, large: true }), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "eyebrow" }, "\u5F88\u9AD8\u5174\uFF0C\u5728\u8FD9\u91CC\u89C1\u5230\u4F60"), /* @__PURE__ */ React.createElement("h2", { id: "person-title" }, person.name), /* @__PURE__ */ React.createElement("div", { className: "profile-tags" }, person.tags.map((t) => /* @__PURE__ */ React.createElement("span", { key: t }, "#", t))), /* @__PURE__ */ React.createElement("p", { className: "muted" }, "\u6027\u522B\uFF1A", person.gender), /* @__PURE__ */ React.createElement(ProfileLink, { url: person.baike }))),
-      /* @__PURE__ */ React.createElement("div", { className: "works-heading" }, /* @__PURE__ */ React.createElement("h3", null, "TA \u7684\u559C\u4EBA\u8DB3\u8FF9"), /* @__PURE__ */ React.createElement("span", null, person.participations.length, " \u5B63\u8DB3\u8FF9")),
+      /* @__PURE__ */ React.createElement("div", { className: "works-heading" }, /* @__PURE__ */ React.createElement("h3", null, "TA \u7684\u559C\u4EBA\u8DB3\u8FF9"), /* @__PURE__ */ React.createElement("span", null, person.participations.length, " \u5B63\u8DB3\u8FF9", workCount > 0 && ` \xB7 \u5171 ${workCount} \u4E2A\u4F5C\u54C1`)),
       hasWorks && /* @__PURE__ */ React.createElement("p", { className: "credit-note" }, "\u4F5C\u54C1\u5173\u8054\u4F9D\u636E\u8282\u76EE\u7F72\u540D\u3001\u56E2\u961F\u5173\u7CFB\u53CA\u4E0A\u53F0\u8BB0\u5F55\u6574\u7406\uFF1B\u4E3B\u6F14\u3001\u52A9\u6F14\u540D\u5355\u53EF\u80FD\u4E0D\u5B8C\u6574\u3002"),
       person.participations.map((part) => {
         const season = data.seasons.find((s) => s.id === part.seasonId);
+        const seasonWorkCount = countWorks(person, part.seasonId);
         return /* @__PURE__ */ React.createElement("section", { className: "season-works", key: part.seasonId }, /* @__PURE__ */ React.createElement("div", { className: "season-heading" }, /* @__PURE__ */ React.createElement(
           "span",
           {
             className: `season-label ${seasonColors[data.seasons.indexOf(season)]}`
           },
           season.tag
-        ), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h4", null, season.name), /* @__PURE__ */ React.createElement("small", null, season.year, " \xB7", " ", part.roleDetails.length ? part.roleDetails.join(" / ") : part.roles.join(" / ")))), (part.teams.length > 0 || part.groups.length > 0) && /* @__PURE__ */ React.createElement("div", { className: "affiliation" }, part.teams.length > 0 && /* @__PURE__ */ React.createElement("p", null, /* @__PURE__ */ React.createElement("span", null, "\u5C0F\u961F"), part.teams.join("\u3001")), part.groups.length > 0 && /* @__PURE__ */ React.createElement("p", null, /* @__PURE__ */ React.createElement("span", null, "\u5927\u56E2"), part.groups.join("\u3001"))), part.additionalSources?.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "source-links muted" }, part.additionalSources.map((url, i) => /* @__PURE__ */ React.createElement(
+        ), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h4", null, season.name), /* @__PURE__ */ React.createElement("small", null, season.year, " \xB7", " ", part.roleDetails.length ? part.roleDetails.join(" / ") : part.roles.join(" / "), seasonWorkCount > 0 && ` \xB7 ${seasonWorkCount} \u4E2A\u4F5C\u54C1`))), (part.teams.length > 0 || part.groups.length > 0) && /* @__PURE__ */ React.createElement("div", { className: "affiliation" }, part.teams.length > 0 && /* @__PURE__ */ React.createElement("p", null, /* @__PURE__ */ React.createElement("span", null, "\u5C0F\u961F"), part.teams.join("\u3001")), part.groups.length > 0 && /* @__PURE__ */ React.createElement("p", null, /* @__PURE__ */ React.createElement("span", null, "\u5927\u56E2"), part.groups.join("\u3001"))), part.additionalSources?.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "source-links muted" }, part.additionalSources.map((url, i) => /* @__PURE__ */ React.createElement(
           "a",
           {
             key: url,
@@ -226,9 +239,7 @@
     }, [attempt]);
     const results = useMemo(() => {
       if (!data) return [];
-      return filterPeople(data.people, filters).sort(
-        (a, b) => (sort === "seasons" ? b.participations.length - a.participations.length : 0) || a.name.localeCompare(b.name, "zh-CN")
-      );
+      return sortPeople(filterPeople(data.people, filters), sort);
     }, [data, filters, sort]);
     const tags = useMemo(() => data ? getTags(data.people) : [], [data]);
     const update = (key, value) => setFilters((f) => ({ ...f, [key]: value }));
@@ -353,7 +364,8 @@
         onChange: (e) => setSort(e.target.value)
       },
       /* @__PURE__ */ React.createElement("option", { value: "name" }, "\u59D3\u540D A\u2013Z"),
-      /* @__PURE__ */ React.createElement("option", { value: "seasons" }, "\u53C2\u52A0\u5B63\u6570\u4F18\u5148")
+      /* @__PURE__ */ React.createElement("option", { value: "seasons" }, "\u53C2\u52A0\u5B63\u6570\u4F18\u5148"),
+      /* @__PURE__ */ React.createElement("option", { value: "works" }, "\u53C2\u6F14\u4F5C\u54C1\u6570\u4F18\u5148")
     ))), error ? /* @__PURE__ */ React.createElement("div", { className: "empty", role: "alert" }, /* @__PURE__ */ React.createElement("span", null, ":("), /* @__PURE__ */ React.createElement("h3", null, "\u6863\u6848\u6682\u65F6\u6CA1\u6253\u5F00"), /* @__PURE__ */ React.createElement("p", null, error, "\u3002\u8BF7\u901A\u8FC7\u672C\u5730 HTTP \u670D\u52A1\u6253\u5F00\u9875\u9762\u3002"), /* @__PURE__ */ React.createElement(
       "button",
       {
@@ -361,25 +373,28 @@
         onClick: () => setAttempt((a) => a + 1)
       },
       "\u91CD\u65B0\u52A0\u8F7D"
-    )) : !data ? /* @__PURE__ */ React.createElement("div", { className: "skeleton-grid", "aria-label": "\u6B63\u5728\u52A0\u8F7D" }, Array.from({ length: 12 }, (_, i) => /* @__PURE__ */ React.createElement("div", { className: "skeleton", key: i }))) : results.length ? /* @__PURE__ */ React.createElement("div", { className: "people-grid" }, results.map((person) => /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        className: "person-card",
-        key: person.id,
-        onClick: () => setSelected(person),
-        "aria-label": `\u67E5\u770B${person.name}\u7684\u8BE6\u60C5`
-      },
-      /* @__PURE__ */ React.createElement("div", { className: "portrait-wrap" }, /* @__PURE__ */ React.createElement(Avatar, { person }), /* @__PURE__ */ React.createElement("span", { className: "card-arrow", "aria-hidden": "true" }, "\u2197"), /* @__PURE__ */ React.createElement("span", { className: "season-count" }, person.participations.length, " \u5B63\u8DB3\u8FF9")),
-      /* @__PURE__ */ React.createElement("div", { className: "card-info" }, /* @__PURE__ */ React.createElement("h3", null, person.name), /* @__PURE__ */ React.createElement("p", null, [
-        ...new Set(
-          person.participations.flatMap((p) => p.roles)
-        )
-      ].join(" \xB7 ")), /* @__PURE__ */ React.createElement("div", { className: "season-dots" }, data.seasons.map(
-        (s, i) => person.participations.some(
-          (p) => p.seasonId === s.id
-        ) && /* @__PURE__ */ React.createElement("span", { key: s.id, className: seasonColors[i] }, s.tag)
-      )))
-    ))) : /* @__PURE__ */ React.createElement("div", { className: "empty" }, /* @__PURE__ */ React.createElement("span", null, "\u25E1"), /* @__PURE__ */ React.createElement("h3", null, "\u8FD9\u4E2A\u7EC4\u5408\uFF0C\u8FD8\u6CA1\u6709\u627E\u5230\u559C\u4EBA"), /* @__PURE__ */ React.createElement("p", null, "\u8BD5\u8BD5\u51CF\u5C11\u7B5B\u9009\u6761\u4EF6\uFF0C\u6216\u6362\u4E2A\u540D\u5B57\u3002"), /* @__PURE__ */ React.createElement("button", { className: "primary", onClick: reset }, "\u67E5\u770B\u6240\u6709\u559C\u4EBA"))), data && /* @__PURE__ */ React.createElement("details", { className: "data-notes" }, /* @__PURE__ */ React.createElement("summary", null, "\u5173\u4E8E\u8FD9\u4EFD\u56FE\u9274 \xB7 \u6570\u636E\u6765\u6E90\u4E0E\u6536\u5F55\u8BF4\u660E ", /* @__PURE__ */ React.createElement("span", null, "\u2197")), /* @__PURE__ */ React.createElement("p", null, "\u66F4\u65B0\u4E8E ", data.updatedAt, "\u3002\u6570\u636E\u4FDD\u5B58\u5728\u72EC\u7ACB\u6587\u4EF6\u4E2D\uFF0C\u53EF\u7EE7\u7EED\u6821\u5BF9\u548C\u8865\u5145\u3002"), /* @__PURE__ */ React.createElement("ul", null, data.notes.map((note) => /* @__PURE__ */ React.createElement("li", { key: note }, note))), /* @__PURE__ */ React.createElement("div", { className: "source-links" }, data.seasons.map((s) => /* @__PURE__ */ React.createElement(
+    )) : !data ? /* @__PURE__ */ React.createElement("div", { className: "skeleton-grid", "aria-label": "\u6B63\u5728\u52A0\u8F7D" }, Array.from({ length: 12 }, (_, i) => /* @__PURE__ */ React.createElement("div", { className: "skeleton", key: i }))) : results.length ? /* @__PURE__ */ React.createElement("div", { className: "people-grid" }, results.map((person) => {
+      const workCount = countWorks(person);
+      return /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          className: "person-card",
+          key: person.id,
+          onClick: () => setSelected(person),
+          "aria-label": `\u67E5\u770B${person.name}\u7684\u8BE6\u60C5`
+        },
+        /* @__PURE__ */ React.createElement("div", { className: "portrait-wrap" }, /* @__PURE__ */ React.createElement(Avatar, { person }), /* @__PURE__ */ React.createElement("span", { className: "card-arrow", "aria-hidden": "true" }, "\u2197"), /* @__PURE__ */ React.createElement("div", { className: "card-counts" }, /* @__PURE__ */ React.createElement("span", { className: "season-count" }, person.participations.length, " \u5B63\u8DB3\u8FF9"), workCount > 0 && /* @__PURE__ */ React.createElement("span", { className: "work-count", title: "\u5DF2\u6536\u5F55\u53C2\u6F14\u4F5C\u54C1\uFF0C\u542B\u52A9\u6F14" }, workCount, " \u4E2A\u4F5C\u54C1"))),
+        /* @__PURE__ */ React.createElement("div", { className: "card-info" }, /* @__PURE__ */ React.createElement("h3", null, person.name), /* @__PURE__ */ React.createElement("p", null, [
+          ...new Set(
+            person.participations.flatMap((p) => p.roles)
+          )
+        ].join(" \xB7 ")), /* @__PURE__ */ React.createElement("div", { className: "season-dots" }, data.seasons.map(
+          (s, i) => person.participations.some(
+            (p) => p.seasonId === s.id
+          ) && /* @__PURE__ */ React.createElement("span", { key: s.id, className: seasonColors[i] }, s.tag)
+        )))
+      );
+    })) : /* @__PURE__ */ React.createElement("div", { className: "empty" }, /* @__PURE__ */ React.createElement("span", null, "\u25E1"), /* @__PURE__ */ React.createElement("h3", null, "\u8FD9\u4E2A\u7EC4\u5408\uFF0C\u8FD8\u6CA1\u6709\u627E\u5230\u559C\u4EBA"), /* @__PURE__ */ React.createElement("p", null, "\u8BD5\u8BD5\u51CF\u5C11\u7B5B\u9009\u6761\u4EF6\uFF0C\u6216\u6362\u4E2A\u540D\u5B57\u3002"), /* @__PURE__ */ React.createElement("button", { className: "primary", onClick: reset }, "\u67E5\u770B\u6240\u6709\u559C\u4EBA"))), data && /* @__PURE__ */ React.createElement("details", { className: "data-notes" }, /* @__PURE__ */ React.createElement("summary", null, "\u5173\u4E8E\u8FD9\u4EFD\u56FE\u9274 \xB7 \u6570\u636E\u6765\u6E90\u4E0E\u6536\u5F55\u8BF4\u660E ", /* @__PURE__ */ React.createElement("span", null, "\u2197")), /* @__PURE__ */ React.createElement("p", null, "\u66F4\u65B0\u4E8E ", data.updatedAt, "\u3002\u6570\u636E\u4FDD\u5B58\u5728\u72EC\u7ACB\u6587\u4EF6\u4E2D\uFF0C\u53EF\u7EE7\u7EED\u6821\u5BF9\u548C\u8865\u5145\u3002"), /* @__PURE__ */ React.createElement("ul", null, data.notes.map((note) => /* @__PURE__ */ React.createElement("li", { key: note }, note))), /* @__PURE__ */ React.createElement("div", { className: "source-links" }, data.seasons.map((s) => /* @__PURE__ */ React.createElement(
       "a",
       {
         key: s.id,
