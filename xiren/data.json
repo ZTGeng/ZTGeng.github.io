@@ -425,7 +425,12 @@
           ],
           "teams": [],
           "groups": [],
-          "works": []
+          "works": [
+            {
+              "workId": "yixi-supplement-66",
+              "creditType": "个人署名"
+            }
+          ]
         }
       ]
     },
@@ -948,6 +953,10 @@
             {
               "workId": "erxi-5-3",
               "creditType": "助演"
+            },
+            {
+              "workId": "erxi-5-5",
+              "creditType": "助演"
             }
           ]
         },
@@ -978,6 +987,10 @@
             },
             {
               "workId": "xi1-2-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "xi1-2-10",
               "creditType": "助演"
             },
             {
@@ -1295,6 +1308,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-66",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-6-2",
               "creditType": "个人署名"
             },
@@ -1438,6 +1455,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-11",
               "creditType": "个人署名"
             },
@@ -1450,6 +1471,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-49",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-3-5",
               "creditType": "个人署名"
             },
@@ -1458,11 +1483,19 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-59",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-4-5",
               "creditType": "个人署名"
             },
             {
               "workId": "yixi-5-1",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-66",
               "creditType": "个人署名"
             },
             {
@@ -1599,6 +1632,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-2-8",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-12",
               "creditType": "助演"
             },
@@ -1709,7 +1746,15 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-1",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-6",
+              "creditType": "助演"
+            },
+            {
+              "workId": "yixi-2-8",
               "creditType": "助演"
             },
             {
@@ -1837,6 +1882,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-7",
               "creditType": "个人署名"
             },
@@ -1853,11 +1902,19 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-59",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-4-5",
               "creditType": "个人署名"
             },
             {
               "workId": "yixi-5-1",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-66",
               "creditType": "个人署名"
             },
             {
@@ -2416,7 +2473,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-21",
+              "workId": "yixi-supplement-22",
               "creditType": "个人署名"
             }
           ],
@@ -2452,7 +2509,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-22",
+              "workId": "yixi-supplement-23",
               "creditType": "个人署名"
             }
           ],
@@ -2557,6 +2614,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-11",
               "creditType": "助演"
             },
@@ -2574,6 +2635,10 @@
             },
             {
               "workId": "yixi-3-6",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-59",
               "creditType": "个人署名"
             },
             {
@@ -2784,7 +2849,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-22",
+              "workId": "yixi-supplement-23",
               "creditType": "个人署名"
             }
           ],
@@ -2848,6 +2913,10 @@
             },
             {
               "workId": "yixi-2-18",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-48",
               "creditType": "个人署名"
             },
             {
@@ -3131,6 +3200,10 @@
             {
               "workId": "yixi-2-18",
               "creditType": "助演"
+            },
+            {
+              "workId": "yixi-supplement-48",
+              "creditType": "个人署名"
             },
             {
               "workId": "yixi-3-10",
@@ -3631,6 +3704,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-supplement-48",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-3-8",
               "creditType": "个人署名"
             },
@@ -3895,6 +3972,10 @@
             {
               "workId": "erxi-4-12",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "erxi-5-5",
+              "creditType": "助演"
             }
           ]
         },
@@ -4003,11 +4084,19 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-59",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-4-5",
               "creditType": "个人署名"
             },
             {
               "workId": "yixi-5-1",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-66",
               "creditType": "个人署名"
             },
             {
@@ -4174,6 +4263,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-supplement-48",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-3-8",
               "creditType": "个人署名"
             },
@@ -4244,7 +4337,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-22",
+              "workId": "yixi-supplement-23",
               "creditType": "个人署名"
             }
           ],
@@ -4280,7 +4373,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-4",
+              "workId": "yixi-supplement-5",
               "creditType": "个人署名"
             }
           ],
@@ -4335,6 +4428,10 @@
             {
               "workId": "yixi-2-18",
               "creditType": "助演"
+            },
+            {
+              "workId": "yixi-supplement-48",
+              "creditType": "个人署名"
             },
             {
               "workId": "yixi-4-3",
@@ -4690,7 +4787,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-3",
+              "workId": "yixi-supplement-4",
               "creditType": "个人署名"
             }
           ],
@@ -5502,6 +5599,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-2-8",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-12",
               "creditType": "个人署名"
             },
@@ -5641,12 +5742,16 @@
           "groups": [],
           "works": [
             {
+              "workId": "erxi-supplement-28",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "erxi-2-6",
               "creditType": "助演"
             },
             {
-              "workId": "erxi-supplement-28",
-              "creditType": "个人署名"
+              "workId": "erxi-2-11",
+              "creditType": "助演"
             }
           ],
           "additionalSources": [
@@ -5795,6 +5900,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-11",
               "creditType": "个人署名"
             },
@@ -5816,6 +5925,10 @@
             },
             {
               "workId": "yixi-5-1",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-66",
               "creditType": "个人署名"
             },
             {
@@ -6422,6 +6535,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-supplement-48",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-3-8",
               "creditType": "个人署名"
             },
@@ -6629,6 +6746,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-11",
               "creditType": "助演"
             },
@@ -6646,6 +6767,10 @@
             },
             {
               "workId": "yixi-3-6",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-59",
               "creditType": "个人署名"
             },
             {
@@ -8693,6 +8818,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-7",
               "creditType": "个人署名"
             },
@@ -8709,11 +8838,19 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-59",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-4-5",
               "creditType": "个人署名"
             },
             {
               "workId": "yixi-5-1",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-66",
               "creditType": "个人署名"
             },
             {
@@ -8861,7 +8998,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-11",
+              "workId": "yixi-supplement-12",
               "creditType": "个人署名"
             }
           ],
@@ -9090,6 +9227,10 @@
             {
               "workId": "yixi-2-18",
               "creditType": "助演"
+            },
+            {
+              "workId": "yixi-supplement-48",
+              "creditType": "个人署名"
             },
             {
               "workId": "yixi-3-8",
@@ -9339,6 +9480,10 @@
             {
               "workId": "erxi-4-12",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "erxi-5-5",
+              "creditType": "助演"
             }
           ]
         },
@@ -9523,7 +9668,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-9",
+              "workId": "yixi-supplement-10",
               "creditType": "个人署名"
             }
           ],
@@ -9576,7 +9721,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-3",
+              "workId": "yixi-supplement-4",
               "creditType": "个人署名"
             }
           ],
@@ -9732,7 +9877,15 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-17",
+              "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-supplement-49",
               "creditType": "个人署名"
             },
             {
@@ -9852,7 +10005,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-11",
+              "workId": "yixi-supplement-12",
               "creditType": "个人署名"
             }
           ],
@@ -9977,7 +10130,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-10",
+              "workId": "yixi-supplement-11",
               "creditType": "个人署名"
             }
           ],
@@ -10653,6 +10806,14 @@
             {
               "workId": "yixi-2-2",
               "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
+            },
+            {
+              "workId": "yixi-supplement-49",
+              "creditType": "个人署名"
             }
           ],
           "additionalSources": [
@@ -10965,6 +11126,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-2-8",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-12",
               "creditType": "助演"
             },
@@ -11172,7 +11337,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-4",
+              "workId": "yixi-supplement-5",
               "creditType": "个人署名"
             }
           ],
@@ -12341,6 +12506,10 @@
             {
               "workId": "yixi-1-1",
               "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-2-1",
+              "creditType": "助演"
             },
             {
               "workId": "yixi-2-8",
@@ -13841,6 +14010,10 @@
             {
               "workId": "xi1-5-10",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "xi1-6-2",
+              "creditType": "大团署名"
             }
           ]
         }
@@ -14357,6 +14530,10 @@
               "creditType": "个人署名"
             },
             {
+              "workId": "yixi-supplement-66",
+              "creditType": "个人署名"
+            },
+            {
               "workId": "yixi-6-4",
               "creditType": "个人署名"
             },
@@ -14456,6 +14633,10 @@
             {
               "workId": "yixi-1-2",
               "creditType": "个人署名"
+            },
+            {
+              "workId": "yixi-2-4",
+              "creditType": "助演"
             },
             {
               "workId": "yixi-2-11",
@@ -15273,7 +15454,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-21",
+              "workId": "yixi-supplement-22",
               "creditType": "个人署名"
             }
           ],
@@ -15370,6 +15551,10 @@
               "creditType": "助演"
             },
             {
+              "workId": "yixi-2-8",
+              "creditType": "助演"
+            },
+            {
               "workId": "yixi-2-14",
               "creditType": "个人署名"
             },
@@ -15429,7 +15614,7 @@
           "groups": [],
           "works": [
             {
-              "workId": "yixi-supplement-9",
+              "workId": "yixi-supplement-10",
               "creditType": "个人署名"
             }
           ],
@@ -15940,6 +16125,10 @@
             {
               "workId": "erxi-4-9",
               "creditType": "小队署名"
+            },
+            {
+              "workId": "erxi-5-5",
+              "creditType": "助演"
             }
           ]
         }
@@ -19751,67 +19940,103 @@
       "sourceUrl": "https://baike.baidu.com/item/%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AC%AC%E4%BA%8C%E5%AD%A3/65010962"
     },
     {
-      "id": "yixi-supplement-3",
+      "id": "yixi-supplement-4",
       "seasonId": "yixi",
       "title": "我的爸爸",
       "episode": "初舞台第1期",
       "sourceCredit": "梦涵、庄园",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
     },
     {
-      "id": "yixi-supplement-4",
+      "id": "yixi-supplement-5",
       "seasonId": "yixi",
       "title": "青蛙王子",
       "episode": "初舞台第1期",
       "sourceCredit": "小鹿、璎宁",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
     },
     {
-      "id": "yixi-supplement-9",
+      "id": "yixi-supplement-10",
       "seasonId": "yixi",
       "title": "沉船之恋",
       "episode": "初舞台第2期",
       "sourceCredit": "林慧颖、顿珠",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
     },
     {
-      "id": "yixi-supplement-10",
+      "id": "yixi-supplement-11",
       "seasonId": "yixi",
       "title": "迟到",
       "episode": "初舞台第2期",
       "sourceCredit": "潘越",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
     },
     {
-      "id": "yixi-supplement-11",
+      "id": "yixi-supplement-12",
       "seasonId": "yixi",
       "title": "满分车神",
       "episode": "初舞台第2期",
       "sourceCredit": "杜康、沈驰",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
     },
     {
-      "id": "yixi-supplement-21",
+      "id": "yixi-supplement-22",
       "seasonId": "yixi",
       "title": "潮爷爷",
       "episode": "初舞台第3期",
       "sourceCredit": "周易铎、韩晶如",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
     },
     {
-      "id": "yixi-supplement-22",
+      "id": "yixi-supplement-23",
       "seasonId": "yixi",
       "title": "整蛊大作战",
       "episode": "初舞台第3期",
       "sourceCredit": "小艾、唐马鹿、周泽平",
       "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
-      "note": "补充一喜初舞台小队名称及未完整播出作品，来源：维基百科。"
+      "note": "补充来源：维基百科。"
+    },
+    {
+      "id": "yixi-supplement-48",
+      "seasonId": "yixi",
+      "title": "猫不易咖啡馆",
+      "episode": "2021/11/26第七期场景赛第一场",
+      "sourceCredit": "宗俊涛、杨雨光、强咚咚、尹贝希、大锁、孙天宇、土豆",
+      "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
+      "note": "补充来源：维基百科。"
+    },
+    {
+      "id": "yixi-supplement-49",
+      "seasonId": "yixi",
+      "title": "七年之痒",
+      "episode": "2021/11/26第七期场景赛第一场",
+      "sourceCredit": "王梓、武六七、冠朝",
+      "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
+      "note": "补充来源：维基百科。"
+    },
+    {
+      "id": "yixi-supplement-59",
+      "seasonId": "yixi",
+      "title": "超人不下班",
+      "episode": "2021/12/10第九期积分赛第一场行业观察赛",
+      "sourceCredit": "铁男、扬凡、冠朝、宋木子、合文俊、李飞",
+      "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
+      "note": "补充来源：维基百科。"
+    },
+    {
+      "id": "yixi-supplement-66",
+      "seasonId": "yixi",
+      "title": "这片子真棒",
+      "episode": "2021/12/17第十期积分赛第二场跨界合作赛",
+      "sourceCredit": "傅首尔、宋木子、合文俊、李飞、金靖、刘胜瑛、张祐维、冠朝",
+      "sourceUrl": "https://zh.wikipedia.org/zh-cn/一年一度喜剧大赛",
+      "note": "补充来源：维基百科。"
     },
     {
       "id": "erxi-supplement-25",
@@ -19820,7 +20045,7 @@
       "episode": "初舞台",
       "sourceCredit": "隋鑫、雷淞然",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "erxi-supplement-26",
@@ -19829,7 +20054,7 @@
       "episode": "初舞台",
       "sourceCredit": "帕赛、杨映宇",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "erxi-supplement-27",
@@ -19838,16 +20063,16 @@
       "episode": "初舞台",
       "sourceCredit": "郭秦秀芝、朱美吉、扈帷",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "erxi-supplement-28",
       "seasonId": "erxi",
-      "title": "诸门逆子",
+      "title": "谐门逆子",
       "episode": "初舞台",
       "sourceCredit": "张悦驰、吴亚衡",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "erxi-supplement-29",
@@ -19856,7 +20081,7 @@
       "episode": "初舞台",
       "sourceCredit": "许远驰、刘一君",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "erxi-supplement-30",
@@ -19865,7 +20090,7 @@
       "episode": "初舞台",
       "sourceCredit": "娜娜、曹雪松",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "erxi-supplement-31",
@@ -19874,7 +20099,7 @@
       "episode": "初舞台",
       "sourceCredit": "王森、胡之译",
       "sourceUrl": "https://www.sohu.com/a/587350023_213569",
-      "note": "补充来源：当贝市场公布的25组初舞台节目单；百科未收录此初舞台作品。"
+      "note": "补充来源：当贝市场。"
     },
     {
       "id": "xi3-1-1",
